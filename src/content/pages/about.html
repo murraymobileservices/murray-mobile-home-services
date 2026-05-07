@@ -1,107 +1,79 @@
 ---
-title: "About | Code Stitch Web Designs"
-description: "Meta description for the page"
+title: "About Us | Murray Mobile Home Services | Hudson, FL"
+description: "Murray Mobile Home Services is a family-owned mobile home repair company in Hudson, FL serving Pasco County and Central Florida. 160+ five-star reviews. Call 352-345-5383."
 permalink: "/about/"
 ---
 
 {% extends "layouts/base.html" %}
 
 {% block head %}
-    <link rel="preload" as="image" href="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | avif %}"/>
-    <link rel="preload" as="image" href="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 482, height: 536 }) | avif %}"/>
     <link rel="stylesheet" href="/assets/css/about.css">
 {% endblock %}
 
 {% block body %}
 
-    <!-- ============================================ -->
-    <!--                   Banner                     -->
-    <!-- ============================================ -->
+<!-- ============================================ -->
+<!--                Side By Side                  -->
+<!-- ============================================ -->
 
-    <div id="banner-310">
-        <div class="cs-container">
-            <span class="cs-int-title">About Us</span>
-            <div class="cs-breadcrumbs">
-                <a href="/" class="cs-link">Home</a>
-                <a href="/about/" class="cs-link cs-active">About Us</a>
-            </div>
-        </div>
-        <!--Background Image-->
-        <picture class="cs-background">
-            <!--Mobile Image-->
-            <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | avif %}" type="image/avif">
-            <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | webp %}" type="image/webp">
-            <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | jpeg %}" type="image/jpeg">
-            <!--Tablet Image-->
-            <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2048, height: 942 }) | avif %}" type="image/avif">
-            <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2048, height: 942 }) | webp %}" type="image/webp">
-            <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2048, height: 942 }) | jpeg %}" type="image/jpeg">
-            <!--Desktop Image-->
-            <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | avif %}" type="image/avif">
-            <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | webp %}" type="image/webp">
-            <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | jpeg %}" type="image/jpeg">
-            <img src="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | jpeg %}" alt="library" width="1920" height="482" loading="eager" decoding="async">
-        </picture>
-    </div>
-
-    <!-- ============================================ -->
-    <!--                 Side By Side                 -->
-    <!-- ============================================ -->
-
-    <section id="RPsbs-313">
-        <div class="cs-container">
-            <!-- Left Image Section -->
-            <div class="cs-image-group">
-                <picture class="cs-picture cs-picture1">
-                    <!--Mobile Image-->
-                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 482, height: 536 }) | avif %}" type="image/avif">
-                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 482, height: 536 }) | webp %}" type="image/webp">
-                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 482, height: 536 }) | jpeg %}" type="image/jpeg">
-                    <!--Tablet Image-->
-                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 802, height: 892 }) | avif %}" type="image/avif">
-                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 802, height: 892 }) | webp %}" type="image/webp">
-                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 802, height: 892 }) | jpeg %}" type="image/jpeg">
-                    <!--Desktop Image-->
-                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 1044, height: 1162 }) | avif %}" type="image/avif">
-                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 1044, height: 1162 }) | webp %}" type="image/webp">
-                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 1044, height: 1162 }) | jpeg %}" type="image/jpeg">
-                    <img src="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 1044, height: 1162 }) | jpeg %}" alt="lawyers" width="522" height="581" decoding="async">
-                </picture>
-                <picture class="cs-picture cs-picture2">
-                    <!--Mobile Image-->
-                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 366, height: 354 }) | avif %}" type="image/avif">
-                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 366, height: 354 }) | webp %}" type="image/webp">
-                    <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 366, height: 354 }) | jpeg %}" type="image/jpeg">
-                    <!--Tablet Image-->
-                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 600, height: 578 }) | avif %}" type="image/avif">
-                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 600, height: 578 }) | webp %}" type="image/webp">
-                    <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 600, height: 578 }) | jpeg %}" type="image/jpeg">
-                    <!--Desktop Image-->
-                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 780, height: 752 }) | avif %}" type="image/avif">
-                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 780, height: 752 }) | webp %}" type="image/webp">
-                    <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/construction.jpg" | resize({ width: 780, height: 752 }) | jpeg %}" type="image/jpeg">
-                    <img src="{% getUrl "/assets/images/construction.jpg" | resize({ width: 780, height: 752 }) | jpeg %}" alt="gavel" width="390" height="376" loading="lazy" decoding="async">
-                </picture>
-            </div>
-            <!-- Right Content Section-->
-            <div class="cs-content">
-                <span class="cs-topper">About Us</span>
-                <h2 class="cs-title">About CodeStitch</h2>
-                <p class="cs-text">
-                    In consequat tincidunt turpis sit amet imperdiet. Praesent Class officelan nonatoureanor mauris laoreet, iaculis libero quis. Curabitur et tempus eri consequat tincidunt turpis sit amet imperdiet. Praesent nonatourean olei aptent taciti sociosqu ad litora torquent per.
-                </p>
-                <div class="cs-quote">
-                    <span class="cs-quote-text">
-                        In consequat tincidunt turpis sit amet imperdiet. Praesent Classei consequat tincidunt turpis sit amet imperdiet for mind.
-                    </span>
-                    <span class="cs-name">Justin Time</span>
-                    <span class="cs-job">CEO-Founder</span>
-                    <img class="cs-quote-icon" loading="lazy" decoding="async" src="/assets/svgs/quote.svg" alt="gavel" width="136" height="77">
+<section id="sbs-1982">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">WHO WE ARE</span>
+            <h2 class="cs-title">About Murray Mobile Home Services</h2>
+            <p class="cs-text-large">
+                Murray Mobile Home Services is a family-owned company based in Hudson, Florida. We specialize in mobile home foundation repair, re-leveling, vapor barrier installation, skirting, subfloor repair and foundation retrofit work for real estate transactions. We serve homeowners and real estate professionals across Pasco County, Hernando County, and communities throughout Central Florida.
+            </p>
+            <p class="cs-text-large">
+                We are a small team driven to provide the best service possible for each customer. Every project is handled by one dedicated foundation specialist from start to finish so you get consistent quality and personal accountability, not a revolving door of different crews. Your money goes directly to a small family business, not a multi-million dollar corporation.
+            </p>
+            <a href="/contact/" class="cs-button-solid">Get Started</a>
+            <div class="cs-ratings">
+                <div class="cs-stars">
+                    <img class="cs-star" loading="lazy" decoding="async" src="/assets/svgs/5-stars.svg" alt="star" width="24" height="24" aria-hidden="true">
+                    <img class="cs-star" loading="lazy" decoding="async" src="/assets/svgs/5-stars.svg" alt="star" width="24" height="24" aria-hidden="true">
+                    <img class="cs-star" loading="lazy" decoding="async" src="/assets/svgs/5-stars.svg" alt="star" width="24" height="24" aria-hidden="true">
+                    <img class="cs-star" loading="lazy" decoding="async" src="/assets/svgs/5-stars.svg" alt="star" width="24" height="24" aria-hidden="true">
+                    <img class="cs-star" loading="lazy" decoding="async" src="/assets/svgs/5-stars.svg" alt="star" width="24" height="24" aria-hidden="true">
                 </div>
-                <a href="/contact/" class="cs-button-solid">Get in Touch</a>
+                <div class="cs-rating">
+                    <h3 class="cs-h3">99.99% Customer Satisfaction</h3>
+                    <p class="cs-rating-text">
+                        4.9-Star Average Rating Based on 160+ Google reviews from real customers across our service area.
+                    </p>
+                </div>
+                <img class="cs-icon" loading="lazy" decoding="async" src="/assets/svgs/speech-marks.svg" alt="star" width="20" height="20">
             </div>
         </div>
-    </section>
+        <div class="cs-image-group">
+            <picture class="cs-background">
+                <!-- Mobile Image -->
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/shower.jpg' | resize({ width: 630, height: 680}) | avif %}" type="image/avif">
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/shower.jpg' | resize({ width: 630, height: 680}) | webp %}" type="image/webp">
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/shower.jpg' | resize({ width: 630, height: 680}) | jpeg %}" type="image/jpeg">
+                <!-- Tablet Image -->
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/shower.jpg' | resize({ width: 630, height: 680}) | avif %}" type="image/avif">
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/shower.jpg' | resize({ width: 630, height: 680}) | webp %}" type="image/webp">
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/shower.jpg' | resize({ width: 630, height: 680}) | jpeg %}" type="image/jpeg">
+                <!-- Desktop Image -->
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/shower.jpg' | resize({ width: 630, height: 680}) | avif %}" type="image/avif">
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/shower.jpg' | resize({ width: 630, height: 680}) | webp %}" type="image/webp">
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/shower.jpg' | resize({ width: 630, height: 680}) | jpeg %}" type="image/jpeg">
+                <img src="{% getUrl '/assets/images/shower.jpg' | resize({ width: 630, height: 680}) | jpeg %}" alt="shower" width="630" height="680" loading="lazy" decoding="async" aria-hidden="true">
+            </picture>
+
+            <div class="cs-box">
+                <img class="cs-box-icon" loading="lazy" decoding="async" src="/assets/svgs/person-group.svg" alt="people" width="60" height="60">
+                <span class="cs-desc">
+                    160+
+                </span>
+                <p class="cs-box-text">
+                    Five-star reviews from homeowners across Central Florida
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
 
     {% include 'sections/cta.html' %}
 

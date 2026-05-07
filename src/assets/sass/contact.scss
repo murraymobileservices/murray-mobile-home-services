@@ -11,351 +11,472 @@
 
 /* Mobile - 360px */
 @media only screen and (min-width: 0rem) {
-    #cs-contact-265 {
-        padding: var(--sectionPadding);
+	#contact-2404 {
+		margin-top: 6rem;
+		padding: var(--sectionPadding);
+		position: relative;
+		z-index: 1;
 
-        .cs-container {
-            width: 100%;
-            /* changes to 1280px at tablet */
-            max-width: calc(550 / 16 * 1rem);
-            margin: auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            /* 48px - 64px */
-            gap: clamp(3rem, 6vw, 4rem);
-        }
+		.cs-container {
+			width: 100%;
+			/* changes to 1280px at desktop */
+			max-width: calc(704/16 * 1rem);
+			margin: auto;
+			display: grid;
+			grid-template-columns: repeat(12, 1fr);
+			justify-content: center;
+			align-items: stretch;
+			flex-direction: column;
+			column-gap: calc(16/16 * 1rem);
+			/* chnages to 64px at desktop */
+			row-gap: calc(16/16 * 1rem);
+			position: relative;
+		}
 
-        .cs-content {
-            /* set text align to left if content needs to be left aligned */
-            text-align: left;
-            width: 100%;
-            margin: 0 0 calc(32 / 16 * 1rem) 0;
-            display: flex;
-            flex-direction: column;
-            /* centers content horizontally, set to flex-start to left align */
-            align-items: flex-start;
-        }
+		.cs-content {
+			text-align: left;
+			width: 100%;
+			display: contents;
+			flex-direction: column;
+			align-items: flex-start;
+			justify-content: space-between;
+			gap: calc(48/16 * 1rem);
+		}
 
-        #cs-form-265 {
-            label {
-                font-size: calc(16 / 16 * 1rem);
-                line-height: 1.5em;
-                font-weight: 700;
-                /* 12px - 20px */
-                margin-bottom: clamp(0.75rem, 1.3em, 1.25rem);
-                color: var(--headerColor);
-                display: flex;
-                justify-content: center;
-                align-items: flex-start;
-                flex-direction: column;
-            }
+		.cs-group {
+			display: contents;
+		}
 
-            .cs-label-message {
-                /* 32px - 48px */
-                margin-bottom: clamp(2rem, 6.3vw, 3rem);
-            }
+		.cs-topper {
+			color: var(--secondary);
+		}
 
-            input,
-            textarea {
-                font-size: calc(16 / 16 * 1rem);
-                width: 100%;
-                height: calc(64 / 16 * 1rem);
-                margin-top: calc(4 / 16 * 1rem);
-                padding-left: calc(20 / 16 * 1rem);
-                border: 1px solid #b4b2c7;
-                border-radius: calc(4 / 16 * 1rem);
-                /* prevents border & padding from affecting height */
-                box-sizing: border-box;
-                transition: border 0.3s;
+		.cs-title {
+			max-width: 12ch;
+		}
 
-                &:hover {
-                    border: 1px solid var(--primary);
-                }
-            }
+		.cs-text {
+			margin-bottom: calc(16/16 * 1rem);
 
-            textarea {
-                font-family: inherit;
-                padding-top: calc(20 / 16 * 1rem);
-                min-height: calc(120 / 16 * 1rem);
-            }
+			&:last-of-type {
+				margin-bottom: 0;
+			}
+		}
 
-            .cs-button-solid {
-                width: 100%;
-            }
-        }
+		.cs-content-group,
+		.cs-card-group,
+		.cs-picture,
+		.cs-form {
+			grid-column: span 12;
+		}
 
-        .cs-button-solid {
-            font-size: calc(16 / 16 * 1rem);
-            /* 46px - 56px */
-            line-height: clamp(2.875rem, 5.5vw, 3.5rem);
-            text-decoration: none;
-            font-weight: 700;
-            text-align: center;
-            margin: 0;
-            color: #fff;
-            min-width: calc(150 / 16 * 1rem);
-            padding: 0 calc(24 / 16 * 1rem);
-            background-color: var(--primary);
-            border-radius: calc(4 / 16 * 1rem);
-            display: inline-block;
-            position: relative;
-            z-index: 1;
-            /* prevents padding from adding to the width */
-            box-sizing: border-box;
+		.cs-picture {
+			width: 100%;
+			height: 100vw;
+			/* temporary margin, removing at tablet */
+			margin: calc(32/16 * 1rem) 0;
+			border-radius: calc(16/16 * 1rem);
+			/* clips image corners */
+			overflow: hidden;
+			display: block;
+			position: relative;
 
-            &:before {
-                content: "";
-                position: absolute;
-                height: 100%;
-                width: 0%;
-                background: #000;
-                opacity: 1;
-                top: 0;
-                left: 0;
-                z-index: -1;
-                border-radius: calc(4 / 16 * 1rem);
-                transition: width 0.3s;
-            }
+			img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+				position: absolute;
+				top: 0;
+				left: 0;
+			}
+		}
 
-            &:hover {
-                &:before {
-                    width: 100%;
-                }
-            }
-        }
+		.cs-contact-text {
+			font-size: calc(16/16 * 1rem);
+			line-height: 1.5em;
+			text-align: left;
+			margin: 0 0 calc(24/16 * 1rem);
+			color: var(--bodyTextColor);
+		}
 
-        .cs-submit {
-            width: 100%;
-            border: none;
-            &:hover {
-                cursor: pointer;
-            }
-        }
+		.cs-card-group {
+			margin: 0;
+			padding: 0;
+			width: 100%;
+			display: grid;
+			grid-template-columns: repeat(12, 1fr);
+			gap: calc(16/16 * 1rem);
+		}
 
-        .cs-right-section {
-            width: 100%;
-            height: calc(320 / 16 * 1rem);
-            /* 24px - 40px top & bottom */
-            /* 20px - 40px left & right */
-            padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 3vw, 2.5rem);
-            /* prevents padding and border from affecting height and width */
-            box-sizing: border-box;
-            border-radius: calc(4 / 16 * 1rem);
-            /* cuts off corners on img tag */
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-            justify-content: flex-end;
-            position: relative;
-        }
+		.cs-item {
+			width: 100%;
+			text-align: center;
+			list-style: none;
+			margin: 0;
+			/* 16px - 20px */
+			padding: clamp(1rem, 3vw, 1.25rem);
+			border-radius: calc(16/16 * 1rem);
+			gap: calc(24/16 * 1rem);
+			background-color: #F9FAFE;
+			/* prevents padding and border from affecting height and width */
+			box-sizing: border-box;
+			grid-column: span 12;
+			grid-row: span 1;
+			display: flex;
+			row-gap: calc(46/16 * 1rem);
+			flex-direction: row;
+			align-items: center;
+			justify-content: flex-start;
+			position: relative;
+			z-index: 1;
+		}
 
-        .cs-header {
-            /* 16px - 20px */
-            font-size: clamp(1rem, 3vw, 1.25rem);
-            line-height: 1.2em;
-            font-weight: 700;
-            margin-bottom: calc(8 / 16 * 1rem);
-            color: var(--bodyTextColorWhite);
-            display: block;
-        }
+		.cs-icon {
+			/* 48px - 72px */
+			height: clamp(3rem, 6vw, 4.5rem);
+			width: auto;
+			display: block;
+		}
 
-        .cs-link {
-            /* 16px - 20px */
-            font-size: clamp(1rem, 3vw, 1.25rem);
-            line-height: 1.2em;
-            text-decoration: none;
-            margin-bottom: calc(20 / 16 * 1rem);
-            color: var(--bodyTextColorWhite);
-            display: block;
-            position: relative;
+		.cs-flex-group {
+			display: flex;
+			flex-direction: column;
+			align-items: flex-start;
+			justify-content: flex-start;
+		}
 
-            &:before {
-                /* Animated underline */
-                content: "";
-                width: 0%;
-                height: 2px;
-                /* current color of the parent */
-                background: currentColor;
-                opacity: 1;
-                position: absolute;
-                display: block;
-                bottom: calc(-2 / 16 * 1rem);
-                left: 0;
-                transition: width 0.3s;
-            }
+		.cs-header {
+			font-weight: bold;
+			color: var(--headerColor);
+			margin: 0;
+		}
 
-            &:hover {
-                &:before {
-                    width: 100%;
-                }
-            }
+		.cs-link {
+			font-size: var(--bodyFontSize);
+			line-height: 1.5em;
+			max-width: calc(450/16 * 1rem);
+			margin: 0;
+			padding: 0;
+			color: var(--bodyTextColor);
+			text-decoration: none;
+			word-break: break-word;
+			overflow-wrap: break-word;
+			text-align: left;
+		}
 
-            &:last-of-type {
-                margin-bottom: 0;
-            }
-        }
+		.cs-form {
+			width: 100%;
+			/* 24px - 48px top and bottom */
+			/* 16px - 32px left and right */
+			padding: clamp(1.5rem, 5.18vw, 3rem) clamp(1rem, 4vw, 2rem);
+			/* prevents flexbox from affecting height and width */
+			box-sizing: border-box;
+			background-color: #F9FAFE;
+			border-radius: calc(16/16 * 1rem);
+			display: grid;
+			grid-template-columns: repeat(12, 1fr);
+			justify-content: space-between;
+			flex-wrap: wrap;
+			align-items: center;
+			gap: calc(12/16 * 1rem);
+		}
 
-        .cs-block {
-            /* sends second address line to the bottom on its own line */
-            display: block;
-        }
+		.cs-label {
+			/* 14px - 16px */
+			font-size: clamp(0.875rem, 1.5vw, 1rem);
+			width: 100%;
+			color: var(--headerColor);
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: flex-start;
+			grid-column: span 12;
+			gap: calc(4/16 * 1rem);
+		}
 
-        .cs-bg-picture {
-            width: 100%;
-            height: 100%;
-            display: block;
-            position: absolute;
-            top: 0;
-            left: 0;
-            z-index: -1;
-            transition: transform 0.6s;
+		.cs-input {
+			font-size: calc(16/16 * 1rem);
+			width: 100%;
+			height: calc(56/16 * 1rem);
+			padding: 0;
+			padding-left: calc(24/16 * 1rem);
+			color: var(--headerColor);
+			background-color: #F0F5FF;
+			border-radius: calc(8/16 * 1rem);
+			border: none;
+			/* prevents padding from adding to height and width */
+			box-sizing: border-box;
+			&::placeholder {
+				color: #4c4a48;
+			}
+		}
 
-            &:before {
-                /* background color overlay */
-                content: "";
-                position: absolute;
-                display: block;
-                height: 100%;
-                width: 100%;
-                background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.8) 100%);
-                top: 0;
-                left: 0;
-                z-index: 1;
-            }
+		.cs-textarea {
+			min-height: calc(120/16 * 1rem);
+			padding-top: calc(24/16 * 1rem);
+			margin-bottom: calc(12/16 * 1rem);
+			font-family: inherit;
+		}
 
-            img {
-                position: absolute;
-                top: 0;
-                left: 0;
-                height: 100%;
-                width: 100%;
-                /* Makes img tag act as a background image */
-                object-fit: cover;
-            }
-        }
-    }
+		.cs-button-wrapper {
+			margin: 0;
+			grid-column: span 12;
+		}
+
+		.cs-button-solid {
+			font-size: calc(16/16 * 1rem);
+			/* 46px - 56px */
+			line-height: clamp(2.875em, 5.5vw, 3.5em);
+			text-decoration: none;
+			font-weight: 700;
+			text-align: center;
+			margin: 0;
+			color: #1a1a1a;
+			border: none;
+			min-width: calc(150/16 * 1rem);
+			padding: 0 calc(24/16 * 1rem);
+			background-color: var(--secondary);
+			border-radius: calc(4/16 * 1rem);
+			overflow: hidden;
+			display: inline-block;
+			position: relative;
+			z-index: 1;
+			/* prevents padding from adding to the width */
+			box-sizing: border-box;
+			transition: color 0.3s;
+
+			&:before {
+				content: "";
+				position: absolute;
+				height: 100%;
+				width: 0%;
+				background: #000;
+				opacity: 1;
+				top: 0;
+				left: 0;
+				z-index: -1;
+				border-radius: calc(4/16 * 1rem);
+				transition: width 0.3s;
+			}
+
+			&:hover {
+				color: #fff;
+				&:before {
+					width: 100%;
+				}
+			}
+		}
+
+		.cs-submit {
+			width: auto;
+			border-radius: calc(8/16 * 1rem);
+
+			&:hover {
+				cursor: pointer;
+			}
+		}
+
+		.cs-phone {
+			grid-column: span 12;
+		}
+	}
 }
 
-/* Tablet - 700px */
-@media only screen and (min-width: 43.75rem) {
-    #cs-contact-265 {
-        .cs-container {
-            max-width: calc(1280 / 16 * 1rem);
-        }
+/* Tablet - 768px */
+@media only screen and (min-width: 48rem) {
+	#contact-2404 {
+		.cs-content {
+			flex-direction: row;
+			align-items: stretch;
+		}
 
-        #cs-form-265 {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            flex-wrap: wrap;
+		.cs-content-group {
+			/* temporary padding bottom for tablet */
+			padding-bottom: calc(78/16 * 1rem);
+			align-self: flex-start;
+			grid-column: span 6;
+		}
 
-            label {
-                width: 48%;
-            }
+		.cs-card-group {
+			margin-top: calc(32/16 * 1rem);
+		}
 
-            .cs-label-message {
-                width: 100%;
-            }
-        }
-    }
+		.cs-item {
+			flex-direction: row;
+			grid-column: span 6;
+
+			&:last-of-type {
+				grid-column: span 12;
+			}
+		}
+
+		.cs-label {
+			grid-column: span 6;
+
+			&:last-of-type {
+				grid-column: span 12;
+			}
+		}
+
+		.cs-picture {
+			max-width: calc(522/16 * 1rem);
+			min-height: calc(260/16 * 1rem);
+			height: auto;
+			max-height: 100%;
+			margin: 0;
+			flex: none;
+			grid-column: 7 / span 6;
+			grid-row: 1;
+		}
+
+		.cs-phone {
+			grid-column: span 12;
+		}
+	}
 }
 
-/* Small Desktop - 1024px */
+/* Desktop - 1024px */
 @media only screen and (min-width: 64rem) {
-    #cs-contact-265 {
-        .cs-container {
-            flex-direction: row;
-            justify-content: space-between;
-            align-items: flex-start;
-            gap: calc(80 / 16 * 1rem);
-        }
+	#contact-2404 {
+		.cs-container {
+			max-width: calc(1280/16 * 1rem);
+			display: flex;
+			align-items: stretch;
+			justify-content: space-between;
+			gap: calc(64/16 * 1rem);
+		}
 
-        .cs-left-section {
-            max-width: calc(630 / 16 * 1rem);
-        }
+		.cs-content {
+			width: 100%;
+			flex-direction: row;
+			height: auto;
+			display: flex;
+			justify-content: space-between;
+			/* 40px - 64px */
+			gap: clamp(2.5rem, 5vw, 4rem);
+		}
 
-        #cs-form-265 {
-            label {
-                width: 100%;
-            }
-        }
+		.cs-content-group {
+			width: 100%;
+			max-width: calc(522/16 * 1rem);
+			padding-bottom: 0;
+		}
 
-        .cs-right-section {
-            /* changes to 578px at 1300px wide */
-            height: calc(686 / 16 * 1rem);
-            width: 40vw;
-            max-width: calc(542 / 16 * 1rem);
-            /* prevents flexbox from squishing it */
-            flex: none;
+		.cs-group {
+			display: flex;
+			flex-direction: row;
+			align-items: stretch;
+			justify-content: space-between;
+			/* 40px - 64px */
+			gap: clamp(2.5rem, 5vw, 4rem);
+		}
 
-            &:hover {
-                .cs-bg-picture {
-                    transform: scale(1.1);
-                }
-            }
-        }
+		.cs-card-group {
+			width: 49vw;
+			max-width: calc(694/16 * 1rem);
+			margin: 0;
+			flex: none;
+		}
 
-        .cs-block {
-            /* goes back to inline so it stays "in line" with the rest of the text */
-            display: inline-block;
-        }
-    }
+		.cs-form {
+			width: 49vw;
+			max-width: calc(694/16 * 1rem);
+			flex: none;
+		}
+
+		.cs-label {
+			grid-column: span 6;
+
+			&:last-of-type {
+				grid-column: span 12;
+			}
+		}
+
+		.cs-submit {
+			width: auto;
+			grid-column: span 6;
+		}
+
+		.cs-picture {
+			width: 100%;
+			max-width: calc(522/16 * 1rem);
+			height: auto;
+			flex: auto;
+		}
+
+		.cs-phone {
+			grid-column: span 12;
+		}
+	}
 }
 
-/* Small Desktop - 1300px */
+/* Large Desktop - 1300px */
 @media only screen and (min-width: 81.25rem) {
-    #cs-contact-265 {
-        #cs-form-265 {
-            column-gap: calc(0 / 16 * 1rem);
-            label {
-                width: 48%;
-                max-width: calc(305 / 16 * 1rem);
-            }
+	#contact-2404 {
+		.cs-card-group {
+			align-self: flex-end;
+		}
+		.cs-item {
+			grid-column: span 4;
+			flex-direction: column;
+			align-items: flex-start;
+			justify-content: space-between;
 
-            .cs-label-message {
-                max-width: 100%;
-            }
-        }
-
-        .cs-right-section {
-            height: calc(578 / 16 * 1rem);
-        }
-    }
+			&:last-of-type {
+				grid-column: span 4;
+			}
+		}
+	}
 }
 
 /* Dark Mode */
 @media only screen and (min-width: 0rem) {
-    body.dark-mode {
-        #cs-contact-265 {
-            .cs-text,
-            .cs-title {
-                color: var(--bodyTextColorWhite);
-            }
+	body.dark-mode {
+		#contact-2404 {
+			background-color: rgba(0, 0, 0, 0.2);
+			.cs-title,
+			.cs-text,
+			.cs-header,
+			.cs-link,
+			.cs-label,
+			.cs-contact-text {
+				color: var(--bodyTextColorWhite);
+			}
 
-            #cs-form-265 {
-                label,
-                input,
-                textarea {
-                    background-color: transparent;
-                    color: var(--bodyTextColorWhite);
+			.cs-item {
+				background-color: rgba(0, 0, 0, 0.4);
+			}
 
-                    &::placeholder {
-                        /* lighten up the color of the text by 40%*/
-                        filter: brightness(1.4);
-                    }
-                }
-            }
+			.cs-contact-text,
+			.cs-link {
+				opacity: 0.8;
+			}
 
-            .cs-bg-picture {
-                background-color: #000;
+			.cs-topper {
+				color: var(--secondary);
+			}
 
-                img {
-                    /* lets parent background-color bleed through and darken it */
-                    opacity: 0.5;
-                }
-            }
-        }
-    }
+			.cs-icon-wrapper {
+				border-color: #fff;
+			}
+
+			.cs-icon {
+				/* makes it white */
+				filter: grayscale(1) brightness(1000%);
+			}
+
+			.cs-form {
+				background-color: var(--medium);
+			}
+
+			.cs-input {
+				background-color: rgba(255, 255, 255, 0.2);
+				color: #fff;
+				&::placeholder {
+					color: #fff;
+					opacity: 0.8;
+				}
+			}
+		}
+	}
 }

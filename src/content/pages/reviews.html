@@ -12,180 +12,163 @@ permalink: "/reviews/"
 
 {% block body %}
 
-    <!-- ============================================ -->
-    <!--                   Banner                     -->
-    <!-- ============================================ -->
+<!-- ============================================ -->
+<!--                      Stats                   -->
+<!-- ============================================ -->
 
-    <div id="banner-310">
-        <div class="cs-container">
-            <span class="cs-int-title">Reviews</span>
-            <div class="cs-breadcrumbs">
-                <a href="/" class="cs-link">Home</a>
-                <a href="/reviews/" class="cs-link cs-active">Reviews</a>
+<section id="stats-2052">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">HEAR IT FROM OUR CUSTOMERS</span>
+            <h1 class="cs-title">See the Results for Yourself</h1>
+        </div>
+        <div class="cs-wrapper">
+            <div class="cs-video-wrapper">
+                <iframe
+                    class="cs-picture"
+                    src="https://tube.rvere.com/embed?v=ZOW2i7caTWs"
+                    title="YouTube video player"
+                    frameBorder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen>
+                </iframe>
             </div>
         </div>
-        <!--Background Image-->
-        <picture class="cs-background">
-            <!--Mobile Image-->
-            <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | avif %}" type="image/avif">
-            <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | webp %}" type="image/webp">
-            <source media="(max-width: 600px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 640, height: 600 }) | jpeg %}" type="image/jpeg">
-            <!--Tablet Image-->
-            <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2048, height: 942 }) | avif %}" type="image/avif">
-            <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2048, height: 942 }) | webp %}" type="image/webp">
-            <source media="(max-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2048, height: 942 }) | jpeg %}" type="image/jpeg">
-            <!--Desktop Image-->
-            <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | avif %}" type="image/avif">
-            <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | webp %}" type="image/webp">
-            <source media="(min-width: 1024px)" srcset="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | jpeg %}" type="image/jpeg">
-            <img src="{% getUrl "/assets/images/cabinets.jpg" | resize({ width: 2500, height: 628 }) | jpeg %}" alt="library" width="1920" height="482" loading="eager" decoding="async">
-        </picture>
     </div>
+</section>
 
-    <!-- ============================================ -->
-    <!--                   Reviews                    -->
-    <!-- ============================================ -->
+<!-- ============================================ -->
+<!--                   Reviews                    -->
+<!-- ============================================ -->
 
-    <section id="reviews-67">
-        <div class="cs-container">
-            <div class="cs-content">
-                <span class="cs-topper">Our Reviews</span>
-                <h2 class="cs-title">Words From Our Customers</h2>
-                <p class="cs-text">
-                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sit dolor volutpat porttitor sagittis nunc nisl. Sagittis sit pellentesque gravida viverra. Leo ut sed euismod tortor risus et. Ornare non neque, leo, ornare. Lorem ipsum dolor sit amet.
-                </p>
-            </div>
-            <ul class="cs-card-group">
-                <!-- Review 1 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore, debitis!
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 2 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 3 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 1 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore, debitis!
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 2 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 3 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 1 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Inventore, debitis!
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 2 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-                <!-- Review 3 -->
-                <li class="cs-item">
-                    <img class="cs-item-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/profile.svg" alt="profile picture" width="80" height="80">
-                    <p class="cs-item-text">
-                        Dictum dolor, nullam morbi sem in auctor proin. Consequat dolor habitasse nam sed tempor. Viverra magna pharetra rhoncus, nec sed ullamcorper lectus et. Auctor velit diam fermentum consequat. Feugiat viverra massa urna, volutpat orci imperdiet eget eget.
-                    </p>
-                    <div class="cs-info">
-                        <div class="cs-flex-group">
-                            <span class="cs-name">Jon Doe</span>
-                            <span class="cs-desc">Homeowner</span>
-                        </div>
-                        <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
-                    </div>
-                </li>
-            </ul>
-            <a href="/contact/" class="cs-button-solid">Get in Touch</a>
+<section id="reviews-64">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">Our Reviews</span>
+            <h2 class="cs-title">Words From Our Customers</h2>
+            <p class="cs-text">
+                We let our work speak for itself. With over 160 five-star reviews on Google, Murray Mobile Home Services has earned the trust of mobile home owners across the Hudson area and beyond. Every review below is from a real customer because the best measure of a company is what people say after the job is done.
+            </p>
         </div>
-    </section>
+
+        <ul class="cs-card-group">
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">Umar R</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    This company has been so incredible to work with. Chris is extremely knowledgeable and pleasant over the phone, and even though I barely knew how to describe the issues I was having with my trailer, he correctly identified the issue and sent a crew to my house within the week. The boys were on time, called me when they were on the way, and were extremely polite before getting straight to work. The photos they took of before and after were shocking to see- My vapor barrier before was in tatters due to hurricane damage, and after they came out it looked gorgeous. Highly recommend these guys, great price and great work.
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">Travis</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    *Recommended* Thanks to the team at Murray! I’m very pleased I gave them a call. Mr Murray provided us with an excellent, no-nonsense estimate and finished with professional execution. He even took pictures of the underneath so I knew it was done well. The work was clean and they left the site neat. A+
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">Diego C</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    I spoke with Chris when I called and I was looking for advice on what to do regarding my mobile home. He spoke with clarity and was very knowledgeable in explaining my situation. I would definitely use this company in the future for my mobile home needs. Chris needs a promotion for sure!
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">William D</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    Murray Mobile is fantastic. One of the best customer care experiences I've ever had was recently with Chris Rattray. His experience and knowledge of the industry is amazing. I appreciate his guidance and integrity in helping me with complex questions and getting what I needed. I would recommend Murray to anyone in the Tampa Bay region.
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">Alonso D</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    The team at Murray Mobile is the best. I called Chris to get myself an appointment since my house was having some sagging problems, and I was seen within a week. After the inspection they told me that I needed a "releveling", gave me a good price, and came out quickly. My doors don't scrape the floors anymore, and they even added supports underneath so it won't fall as fast. Recommended!
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">Matt</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    Professional and polite. When I called Murray's, I knew I needed a lot of repairs and didn't have a ton of cash to put into them. Chris Rattray worked with me over the phone, even putting the owner on the line so that they could work within my budget to get my home in better condition. We started with basics like levelling and pier rebuilds, and I will becoming back later for skirting and some floor repairs. Great people. Thank you all so much for what you do.
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">Alex-Gabriel Q</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    Emmit with MMHS is a great guy. When he came for an inspection, he took extensive photos so I could see the damage under my trailer. Apparently without skirting animals will do anything they can to rip up your insulation and vapor barrier.... Luckily, the guys were able to replace both AND put skirting around my whole home within four days. The after pictures truly look almost like a different house. Thanks!
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">Marissa G</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    Murray Mobile Home Services is the best!!! My flooring was trashed from years of neglect and abuse, and when they left after the job I felt as if I'd removed ten years from the age of my trailer. They replaced my whole floor in just a few days, and were unintrusive. For their price I'd hire them four times over if I had more work to get done!
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">Meridienne W</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    murrays is the best. they really helped my mom out after a storm had flooded out her insulation, they ripped it out and replaced it at a great price. for something you don't look at very often, my mom definitely was stressed! highly recommend these guys if you need some peace of mind after a storm.
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">Ave G</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    Emmit is an upstanding guy. When he came out to level my home, he let me know that several of my supports were leaning over. He replaced all of them including new wooden shims under the same price as the original levelling service. For a trailer owner on a budget, this is the best bang for your buck.
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">William S</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    I called Chris because I was having issues with my windows and doors sticking, as well as a large crack in my wall. He got me on the schedule for a releveling, and the crew came within a week. After that, my doors opened properly and the rest of my issues were solved. They're the best!
+                </p>
+            </li>
+
+            <li class="cs-item">
+                <img class="cs-img" src="/assets/svgs/5-stars-yellow.svg" alt="5 star rating" width="116" height="20">
+                <span class="cs-name">Steven R</span>
+                <span class="cs-desc">Google</span>
+                <p class="cs-item-text">
+                    thse guys are awesome, helped out when my trailer was torn up. they ripped up the old flooring, put new stuff down, and even threw in some drywall repair despite saying they don't typicallt offer it. emmit and chris really work within your budget and try to help you out as much as they can. fantastic company, i will be coming back.
+                </p>
+            </li>
+
+        </ul>
+
+        <a aria-label="contact us" href="/contact/" class="cs-button-solid">Contact Us</a>
+    </div>
+</section>
+
+
+<script src="video.js"></script>
 
     {% include 'sections/cta.html' %}
 

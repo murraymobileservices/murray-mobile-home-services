@@ -2,79 +2,51 @@
 <!--                   Footer                     -->
 <!-- ============================================ -->
 
-<footer id="cs-footer-275">
+<footer id="cs-footer-1781">
     <div class="cs-container">
         <!-- Logo Group -->
         <div class="cs-logo-group">
-            <a aria-label="go back to home" class="cs-logo" href="/">
-                <img class="cs-logo-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/logo-light.svg" alt="logo" width="240" height="32">
-            </a>
-            <p class="cs-text">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi elementum tincidunt vitae velit dolor cras tellus nisl habitant. Consectetur pellentesque dignissim sed amet.
-            </p>
-            <div class="cs-social">
-                <a class="cs-social-link" aria-label="visit google profile" href="{{ client.address.mapLink }}" target="_blank" rel="noopener">
-                    <img class="cs-social-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/google.svg" alt="google" width="11" height="11">
-                </a>
-                <a class="cs-social-link" aria-label="visit facebook profile" href="{{ client.socials.facebook }}" target="_blank" rel="noopener">
-                    <img class="cs-social-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/facebook.svg" alt="facebook" width="6" height="11">
-                </a>
-                <a class="cs-social-link" aria-label="visit instagram profile" href="{{ client.socials.instagram }}" target="_blank" rel="noopener">
-                    <img class="cs-social-img" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/instagram.svg" alt="instagram" width="11" height="11">
-                </a>
-            </div>
+            <img class="cs-logomark" src="/assets/svgs/logo.svg" alt="logo" loading="lazy" decoding="async" height="100" width="122">
+        </div>
+        <div class="cs-ul-wrapper">
+            <!-- Contact Info -->
+            <p class="cs-text">Family-owned mobile home repair services serving Pasco County, Hernando County, Spring Hill, New Port Richey, Brooksville, Zephyrhills and communities across Central Florida.</p>
+            <ul class="cs-ul cs-ul-contact">
+                <li class="cs-li">
+                    <span class="cs-topper">Call us anytime</span>
+                    <a class="cs-contact" href="tel:{{client.phoneForTel}}">+1 {{client.phoneFormatted}}</a>
+                </li>
+                <li class="cs-li">
+                    <span class="cs-topper">Visit our location</span>
+                    <a class="cs-contact" href="{{client.address.mapLink}}">{{client.address.lineOne}}, {{client.address.state}}, {{client.address.zip}}</a>
+                </li>
+            </ul>
         </div>
         <!-- Links -->
-        <ul class="cs-nav">
-            <li class="cs-nav-li">
-                <span class="cs-header">Sitemap</span>
-            </li>
-            <li class="cs-nav-li">
-                <a class="cs-nav-link" href="/">Home</a>
-            </li>
-            <li class="cs-nav-li">
-                <a class="cs-nav-link" href="/about/">About</a>
-            </li>
-            <li class="cs-nav-li">
-                <a class="cs-nav-link" href="/reviews/">Reviews</a>
-            </li>
-            <li class="cs-nav-li">
-                <a class="cs-nav-link" href="/blog/">Blog</a>
-            </li>
-            <li class="cs-nav-li">
-                <a class="cs-nav-link" href="/contact/">Contact</a>
-            </li>
-        </ul>
-        <ul class="cs-nav">
-            <li class="cs-nav-li">
-                <span class="cs-header">Projects</span>
-            </li>
-            <li class="cs-nav-li">
-                <a class="cs-nav-link" href="/project-one/">Project One</a>
-            </li>
-            <li class="cs-nav-li">
-                <a class="cs-nav-link" href="/project-two/">Project Two</a>
-            </li>
-        </ul>
-        <!-- Contact Info -->
-        <ul class="cs-contact">
-            <li class="cs-nav-li">
-                <span class="cs-header">Contact</span>
-            </li>
-            <li class="cs-contact-li">
-                <a class="cs-contact-link cs-address" href="{{ client.address.mapLink }}" target="_blank" rel="noopener">
-                    {{ client.address.lineOne }}, <br>
-                    {{ client.address.lineTwo }}, <br>
-                    {{ client.address.city }}, {{ client.address.state }}
-                    {{ client.address.zip }}
-                </a>
-            </li>
-            <li class="cs-contact-li">
-                <a class="cs-contact-link" href="tel:{{ client.phoneForTel }}">{{ client.phoneFormatted }}</a>
-            </li>
-            <li class="cs-contact-li">
-                <a class="cs-contact-link" href="mailto:{{ client.email }}">{{ client.email }}</a>
-            </li>
-        </ul>
+        <div class="cs-ul-wrapper">
+            <span class="cs-header">Sitemap</span>
+            <ul class="cs-ul">
+                <li class="cs-li">
+                    <a class="cs-link" href="/">Home</a>
+                </li>
+                <li class="cs-li">
+                    <a class="cs-link" href="/about/">About Us</a>
+                </li>
+                <li class="cs-li">
+                    <a class="cs-link" href="/reviews/">Reviews</a>
+                </li>
+                <li class="cs-li">
+                    <a class="cs-link" href="/contact/">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="cs-bottom">
+        <span class="cs-credit">
+            © Copyright 2026 Murray Mobile Home Services | Hand-Coded by <a href="https://miltonkeyneswebdesigns.com/" class="cs-credit-link" target="_blank">Milton Keynes Web Designs</a>
+        </span>
+        <div class="cs-bottom-links">
+            <a href="/legal/privacy-policy/" class="cs-bottom-link">Privacy Policy</a>
+        </div>
     </div>
 </footer>
