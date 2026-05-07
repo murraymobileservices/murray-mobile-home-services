@@ -1070,7 +1070,7 @@
 
             &:hover {
                 background-color: #fff;
-                color: var(--headerColor);
+                color: var(--bodyTextColorWhite) !important;
             }
         }
     }
