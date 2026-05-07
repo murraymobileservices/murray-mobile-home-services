@@ -256,6 +256,16 @@
 /* Dark Mode */
 @media only screen and (min-width: 0rem) {
     body.dark-mode {
+        #main {
+            .cs-topper, a {
+                color: var(--darkModeBlue) !important;
+            }
+    
+            .cs-button-solid {
+                color: #fff !important;
+            }
+        }
+
         #content-page-1535 {
             background-color: var(--dark);
             

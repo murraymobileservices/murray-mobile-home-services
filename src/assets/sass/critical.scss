@@ -260,6 +260,12 @@
             .cs-icon {
                 filter: invert(1) brightness(1000%);
             }
+
+            .cs-item:hover {
+                .cs-h3 {
+                    color: #E6EEFF !important;
+                }  
+            }
         }
     }
 }

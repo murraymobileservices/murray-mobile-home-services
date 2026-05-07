@@ -260,6 +260,11 @@
 /* Dark Mode */
 @media only screen and (min-width: 0rem) {
     body.dark-mode {
+
+        .cs-topper {
+            color: var(--darkModeBlue) !important;
+        }
+
         #sbs-1982 {
             background-color: rgba(0, 0, 0, 0.2);
 

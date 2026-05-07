@@ -833,6 +833,11 @@
 /* Dark Mode */
 @media only screen and (min-width: 0rem) {
     body.dark-mode {
+
+        .cs-topper, .cs-color {
+            color: var(--darkModeBlue) !important;
+        }
+
         #reviews-1672 {
             .cs-title,
             .cs-review,
