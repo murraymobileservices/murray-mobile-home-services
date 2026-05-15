@@ -8,6 +8,7 @@ permalink: "/florida/hudson/mobile-home-vapor-barrier/"
 
 {% block head %}
     <link rel="stylesheet" href="/assets/css/service-page.css">
+    <link rel="stylesheet" href="/assets/css/vapor-barrier.css">
 {% endblock %}
 
 {% block body %}
@@ -44,6 +45,72 @@ permalink: "/florida/hudson/mobile-home-vapor-barrier/"
                 {{client.name}} repairs and replaces mobile home vapor barriers throughout Hudson. We're based here, we've worked in parks across the area, and we understand what Hudson's ground and climate conditions do to barriers over time. For an in-depth explanation of how vapor barriers work, why they fail, and how we approach repairs, visit our main <a href="/mobile-home-vapor-barrier/">vapor barrier page</a>. This page covers why vapor barriers in Hudson fail faster and more completely than in most other parts of the state.
             </p>
 
+            <h2>What Your Vapor Barrier Protects Against in Hudson</h2>
+            <p>
+                Hudson's Gulf Coast climate puts more pressure on vapor barriers than most areas in the state. The barrier underneath your home is your crawlspace's primary defence against three threats that are constant and aggressive in this area.
+            </p>
+
+            <!-- Vapor Barrier Protection Cards -->
+            <div class="cs-vb-protection">
+                <div class="cs-vb-card">
+                    <picture class="cs-vb-picture">
+                        <!-- Mobile Image -->
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 360, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 360, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 360, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Tablet Image -->
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Desktop Image -->
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <img src="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | jpeg %}" alt="moisture damage underneath a mobile home crawlspace" width="240" height="240" loading="lazy" decoding="async" aria-hidden="true">
+                    </picture>
+                    <h3>Moisture</h3>
+                    <p>Hudson's high water table and perpetually damp sandy soil generate constant upward moisture. Without a sealed barrier, that moisture enters the crawlspace and attacks your insulation, floor joists, and subfloor from below.</p>
+                </div>
+                <div class="cs-vb-card">
+                    <picture class="cs-vb-picture">
+                        <!-- Mobile Image -->
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 360, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 360, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 360, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Tablet Image -->
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Desktop Image -->
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <img src="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | jpeg %}" alt="mold growth on floor joists in a mobile home crawlspace" width="240" height="240" loading="lazy" decoding="async" aria-hidden="true">
+                    </picture>
+                    <h3>Mold</h3>
+                    <p>The warm, dark, humid conditions in a Hudson crawlspace are the ideal environment for mold growth. Once established on floor joists and insulation, spores travel upward into the living space and affect the air your family breathes.</p>
+                </div>
+                <div class="cs-vb-card">
+                    <picture class="cs-vb-picture">
+                        <!-- Mobile Image -->
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 360, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 360, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 360, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Tablet Image -->
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Desktop Image -->
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <img src="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | jpeg %}" alt="pest damage to insulation and wiring in a mobile home crawlspace" width="240" height="240" loading="lazy" decoding="async" aria-hidden="true">
+                    </picture>
+                    <h3>Pests</h3>
+                    <p>Hudson's coastal environment supports rodents, snakes, insects, and other wildlife that use torn or missing barriers as access points to the crawlspace, where they damage wiring, insulation, and ductwork.</p>
+                </div>
+            </div>
+
             <h2>The Ground Underneath Hudson Never Dries Out</h2>
             <p>
                 Vapor barrier failure starts with what's below it, and what's below it in Hudson is perpetually damp sand. The water table across much of western Pasco County sits within a few feet of the surface. Even during the driest weeks of winter, the soil beneath a Hudson mobile home retains enough moisture to generate constant upward evaporation. During the wet season (June through October), the ground is saturated to the point where standing water under the barrier is common after any significant rain event.
@@ -66,7 +133,7 @@ permalink: "/florida/hudson/mobile-home-vapor-barrier/"
                 Storm events cause acute damage. The 2024 Pasco County flooding displaced vapor barriers across Hudson as rising water pushed underneath homes, lifted the sheeting off the ground, deposited silt and debris on top of it, and left it bunched, folded, or floating in standing water. Homes that had functional barriers before the event came out the other side with barriers that needed complete replacement.
             </p>
             <p>
-                The original material quality matters too. Most factory-installed vapor barriers are standard 6 mil polyethylene, the minimum that meets building code. Six mil poly in the conditions Hudson creates is reaching the limit of what the material can handle. The barrier does its job for a number of years and then begins to fail, not because it was defective, but because the environment it's working in is relentless.
+                The original material quality matters too. Most factory-installed vapor barriers are the cheapest material that meets the minimum code requirement. In the conditions Hudson creates, minimum-grade material is reaching the limit of what it can handle. The barrier does its job for a number of years and then begins to fail, not because it was defective, but because the environment it's working in is relentless.
             </p>
 
             <h2>How a Failed Barrier Plays Out in a Hudson Home</h2>
@@ -97,15 +164,15 @@ permalink: "/florida/hudson/mobile-home-vapor-barrier/"
                 Homes that have been through the 2024 flooding are a distinct category. Regardless of the barrier's previous condition, the flood event created a reset point. Barriers that were functional before the flood may no longer be after the water displaced, silted, and damaged the material. If your Hudson home was affected by the flooding and the crawlspace hasn't been inspected since, the barrier should be checked.
             </p>
 
-            <h2>What We Replace It With</h2>
+            <h2>What We Install in Hudson</h2>
             <p>
-                Given what Hudson's crawlspace environment puts a vapor barrier through, the material we install matters. We use reinforced polyethylene rather than standard smooth poly. Reinforced barriers have an internal string or mesh layer that dramatically improves puncture and tear resistance. This makes the barrier more resilient against foot traffic, minor ground movement, and the general stress of sitting on damp Hudson sand for years at a time.
+                Given what Hudson's crawlspace environment puts a vapor barrier through, installing the same minimum-grade material that failed in the first place doesn't make sense. When we replace a barrier in Hudson, we install material that's built to handle the conditions here for the long term, not just meet a code minimum and start degrading.
             </p>
             <p>
-                We secure the barrier to the frame of the home at the edges rather than laying it loosely on the ground. Seams between sheets are overlapped and sealed. The goal is continuous, sealed coverage across the entire ground surface, with no gaps where ground moisture can bypass the barrier and enter the crawlspace.
+                We use reinforced polyethylene with an internal mesh layer that provides significantly greater puncture and tear resistance than the standard smooth material that most homes are originally set up with. This reinforcement means the barrier holds up against foot traffic during future inspections, ground shifting, animal contact, and the constant moisture stress of sitting on Hudson's damp sand year after year. It doesn't become brittle. It doesn't crumble when someone crawls across it five years from now.
             </p>
             <p>
-                The broad <a href="/mobile-home-vapor-barrier/">vapor barrier page</a> covers material thickness, virgin vs recycled resin, and other specification details if you want to dig deeper into what differentiates barrier products.
+                Every barrier we install is secured to the frame of the home at the edges, not laid loosely on the ground. Seams between sheets are overlapped and sealed to create continuous, gap-free coverage. The result is a barrier that performs as a permanent solution for the life of the home rather than a material you'll need to replace again in a few years.
             </p>
 
             <h2>Timing It Right</h2>

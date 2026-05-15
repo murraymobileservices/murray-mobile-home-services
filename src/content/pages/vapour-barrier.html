@@ -8,6 +8,7 @@ permalink: "/mobile-home-vapor-barrier/"
 
 {% block head %}
     <link rel="stylesheet" href="/assets/css/service-page.css">
+    <link rel="stylesheet" href="/assets/css/vapor-barrier.css">
 {% endblock %}
 
 {% block body %}
@@ -36,13 +37,79 @@ permalink: "/mobile-home-vapor-barrier/"
             </picture>
         </div>
         <div class="cs-content">
-            <h1 class="cs-title">Vapor & <span class="cs-color">Moisture Barriers</span></h1>
+            <h1 class="cs-title">Vapor <span class="cs-color">Barriers</span></h1>
             <p>
                 Of all the systems underneath a mobile home, the vapor barrier is probably the least thought about and the most consequential when it fails. It's a sheet of polyethylene plastic on the ground. It doesn't move, it doesn't make noise, and it doesn't do anything visible. But when it tears, deteriorates, or goes missing, everything above it pays the price: the insulation gets wet, the subfloor starts to rot, mold takes hold, pests move in, and the air quality inside the home drops. Every other crawlspace problem either starts with a failing vapor barrier or gets worse because of one.
             </p>
             <p>
                 {{client.name}} repairs and replaces mobile home vapor barriers across Florida. If you're noticing musty smells, soft spots in the floor, or higher energy bills than usual, the barrier underneath your home may be the root cause. <a href="tel:{{client.phoneForTel}}">Get in touch</a> and we'll take a look.
             </p>
+
+            <h2>What Your Vapor Barrier Protects Against</h2>
+            <p>
+                A properly installed vapor barrier is your crawlspace's first line of defence against three persistent threats that affect every mobile home in Florida. When the barrier is intact, these threats stay on the other side of it. When it fails, they move in.
+            </p>
+
+            <!-- Vapor Barrier Protection Cards -->
+            <div class="cs-vb-protection">
+                <div class="cs-vb-card">
+                    <picture class="cs-vb-picture">
+                        <!-- Mobile Image -->
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 360, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 360, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 360, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Tablet Image -->
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Desktop Image -->
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <img src="{% getUrl '/assets/images/moisture.jpg' | resize({ width: 240, height: 240}) | jpeg %}" alt="moisture damage underneath a mobile home crawlspace" width="240" height="240" loading="lazy" decoding="async" aria-hidden="true">
+                    </picture>
+                    <h3>Moisture</h3>
+                    <p>Ground moisture rises constantly through the soil underneath your home. Without a sealed barrier blocking it, that moisture enters the crawlspace, saturates insulation, warps floor joists, and softens your subfloor from below.</p>
+                </div>
+                <div class="cs-vb-card">
+                    <picture class="cs-vb-picture">
+                        <!-- Mobile Image -->
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 360, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 360, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 360, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Tablet Image -->
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Desktop Image -->
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <img src="{% getUrl '/assets/images/mold.jpg' | resize({ width: 240, height: 240}) | jpeg %}" alt="mold growth on floor joists in a mobile home crawlspace" width="240" height="240" loading="lazy" decoding="async" aria-hidden="true">
+                    </picture>
+                    <h3>Mold</h3>
+                    <p>A damp crawlspace is the ideal environment for mold. Once moisture reaches the floor joists, insulation, and the underside of the subfloor, mold establishes quickly in the warm, dark space. Spores travel upward into the home and affect indoor air quality.</p>
+                </div>
+                <div class="cs-vb-card">
+                    <picture class="cs-vb-picture">
+                        <!-- Mobile Image -->
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 360, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 360, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 360, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Tablet Image -->
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <!-- Desktop Image -->
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | avif %}" type="image/avif">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | webp %}" type="image/webp">
+                        <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | jpeg %}" type="image/jpeg">
+                        <img src="{% getUrl '/assets/images/pests.jpg' | resize({ width: 240, height: 240}) | jpeg %}" alt="pest damage to insulation and wiring in a mobile home crawlspace" width="240" height="240" loading="lazy" decoding="async" aria-hidden="true">
+                    </picture>
+                    <h3>Pests</h3>
+                    <p>Rodents, insects, and other wildlife are drawn to damp crawlspaces. A torn or missing barrier gives them direct access to the underside of your home, where they damage wiring, tear apart insulation, and leave contamination behind.</p>
+                </div>
+            </div>
 
             <h2>What People Get Wrong About Vapor Barriers</h2>
             <p>
@@ -61,26 +128,12 @@ permalink: "/mobile-home-vapor-barrier/"
 
             <h3>"The barrier was installed when the home was set up, so it should still be fine."</h3>
             <p>
-                Factory-installed vapor barriers are typically 6 mil polyethylene, which is the minimum thickness that meets building code. Six mil is roughly twice the thickness of a plastic grocery bag. In a crawlspace where it's exposed to foot traffic during inspections, pest activity, ground movement, moisture cycling, and years of UV exposure where gaps in the skirting let light in, a 6 mil barrier has a limited lifespan. We regularly find original barriers that are torn in multiple places, bunched up from ground shifting, or so brittle they crumble when touched. "It was installed when the home was set up" doesn't mean it's still functioning.
+                Factory-installed vapor barriers are often the cheapest material that meets the minimum standard. In a crawlspace where the barrier is exposed to foot traffic during inspections, pest activity, ground movement, moisture cycling, and years of UV exposure where gaps in the skirting let light in, that minimum-grade material has a limited lifespan. We regularly find original barriers that are torn in multiple places, bunched up from ground shifting, or so brittle they crumble when touched. "It was installed when the home was set up" doesn't mean it's still functioning.
             </p>
 
             <h3>"I only need a vapor barrier if I have a moisture problem."</h3>
             <p>
                 By the time you notice a moisture problem inside the home (musty smell, soft floors, mold), the damage in the crawlspace has usually been developing for months. The vapor barrier is preventative. Its job is to stop moisture from entering the crawlspace in the first place, not to fix a problem after it's already happened. Waiting until you have visible symptoms means the insulation, subfloor, and potentially the <a href="/mobile-home-floor-repair/">floor joists</a> have already been affected.
-            </p>
-
-            <h2>How Moisture Moves Underneath a Mobile Home</h2>
-            <p>
-                Understanding why the vapor barrier matters requires understanding how moisture behaves in a crawlspace. There are two mechanisms at work.
-            </p>
-            <p>
-                The first is evaporation. Water in the soil evaporates upward constantly, even when the ground doesn't look or feel particularly wet. In Florida's warm climate, this process is accelerated. The moisture vapour rises from the soil surface and, if unblocked, comes into contact with cooler surfaces in the crawlspace (ductwork, metal fasteners, the underside of the subfloor) where it condenses back into liquid water.
-            </p>
-            <p>
-                The second is capillary action. Soil particles hold water between them, and that water can wick upward through the ground. Even when the surface soil appears dry, moisture is moving upward through the soil structure below. A vapor barrier laid directly on the ground interrupts both of these pathways. It blocks evaporation at the surface and prevents capillary moisture from reaching the air in the crawlspace.
-            </p>
-            <p>
-                When the barrier is torn, missing sections leave the soil exposed. Moisture enters the crawlspace at those points and raises the humidity level in the enclosed space. From there, it affects everything the humid air touches: insulation absorbs it, wood swells and softens, mold spores activate, and metal corrodes. The damage radiates outward from every gap in the barrier.
             </p>
 
             <h2>Repair vs. Replacement</h2>
@@ -97,15 +150,15 @@ permalink: "/mobile-home-vapor-barrier/"
                 We assess the full barrier during the crawlspace inspection and give you a recommendation based on what we actually find. If a repair will hold and the rest of the barrier is in serviceable condition, that's what we'll suggest. If the barrier needs replacing, we'll explain why.
             </p>
 
-            <h2>Material and Thickness</h2>
+            <h2>Material That Lasts</h2>
             <p>
-                Vapor barriers are made from polyethylene (poly) plastic and measured in mils, where one mil equals one thousandth of an inch. The minimum thickness that meets building code for crawlspace applications is 6 mil, but 6 mil is thin. For context, a standard plastic grocery bag is about 0.5 mil, so 6 mil is roughly twelve times that thickness, but it's still susceptible to tearing during inspections, pest activity, or ground movement.
+                Not all vapor barrier material is created equal. The factory-installed barriers that come with most manufactured homes are built to meet the minimum code requirement and nothing more. They do their job for a while, but they're not designed to withstand decades of exposure to Florida's crawlspace conditions. When we replace a vapor barrier, we install material that's built to last a lifetime, not just pass an inspection.
             </p>
             <p>
-                Thicker barriers (10 mil, 12 mil, and up to 20 mil for encapsulation-grade installations) offer better puncture resistance, longer lifespan, and lower permeability (meaning less moisture passes through the material itself). The trade-off is cost. For most mobile home crawlspace applications in Florida, a reinforced 6 mil barrier installed properly with sealed seams and secured edges will perform well and last for years. Reinforced poly uses an internal mesh or string layer that dramatically improves tear resistance compared to standard smooth poly of the same thickness.
+                We use reinforced polyethylene with an internal mesh layer that provides significantly greater puncture and tear resistance than standard smooth poly. This reinforcement means the barrier holds up against foot traffic during future inspections, minor ground shifting, and the general wear that comes with sitting on damp soil for years. It doesn't become brittle. It doesn't fall apart when someone crawls across it. It does the job it was installed to do, and it keeps doing it.
             </p>
             <p>
-                The quality of the polyethylene also matters. Barriers made from virgin resin perform more consistently and last longer than those made from recycled (regrind) material, which can contain contaminants that weaken the sheet over time.
+                Every barrier we install is secured to the frame of the home at the edges, not laid loosely on the ground. Seams between sheets are overlapped and sealed to create continuous, gap-free coverage. The goal is a barrier that performs as a permanent solution rather than a material that needs replacing again in a few years.
             </p>
 
             <h2>What Else Gets Checked During a Vapor Barrier Job</h2>
@@ -130,9 +183,6 @@ permalink: "/mobile-home-vapor-barrier/"
             <h2>Vapor Barriers and Compliance</h2>
             <p>
                 A functioning vapor barrier is a requirement for <a href="/hud-fha-compliance/">HUD and FHA compliance</a>. If you're selling your manufactured home and the buyer's lender requires an <a href="/mobile-home-engineer-report/">engineer's report</a>, a missing or deteriorated vapor barrier will be flagged as a deficiency. It's one of the most common items we see on correction lists, and one of the most straightforward to resolve.
-            </p>
-            <p>
-                HUD code specifies that an equivalent 6 mil polyethylene sheet or other acceptable vapor barrier material should be installed on the ground surface beneath the home. This barrier also allows the total required ventilation area in the crawlspace to be reduced from 1 square foot per 150 square feet of floor area to 1 square foot per 1,500 square feet, because the barrier is managing the primary moisture source.
             </p>
 
             <h2>The Barrier Nobody Thinks About Until It's Too Late</h2>
