@@ -60,6 +60,21 @@
             gtag('js', new Date());
 
             gtag('config', 'G-KBHBZV88Y2');
+
+            // Track clicks on tel: links
+            document.addEventListener('click', function (e) {
+                const link = e.target.closest('a[href^="tel:"]');
+                if (!link) return;
+
+                const phoneNumber = link.getAttribute('href').replace('tel:', '');
+
+                gtag('event', 'phone_call_click', {
+                    'event_category': 'engagement',
+                    'event_label': phoneNumber,
+                    'phone_number': phoneNumber,
+                    'link_text': link.textContent.trim()
+                });
+            });
         </script>
     </body>
 </html>
