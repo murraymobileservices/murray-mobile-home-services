@@ -739,7 +739,6 @@
             max-width: calc(500/16 * 1rem);
             color: var(--bodyTextColorWhite);
             position: relative;
-            /* center the dropdown panel under the trigger */
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -809,6 +808,9 @@
 @media only screen and (min-width: 64rem) {
     #cs-navigation {
         .cs-dropdown {
+            /* default column count - override per instance with --cs-drop-columns, e.g. style="--cs-drop-columns: 2;" */
+            --cs-drop-columns: 1;
+
             position: relative;
             &:hover {
                 cursor: pointer;
@@ -832,7 +834,10 @@
         }
 
         .cs-drop-ul {
+            /* size to content instead of a fixed pixel formula, so long labels never clip */
+            width: max-content;
             min-width: calc(200/16 * 1rem);
+            max-width: 90vw;
             margin: 0;
             padding: 0;
             background-color: #011A62;
@@ -844,10 +849,16 @@
             border-radius: 0 0 calc(16/16 * 1rem) calc(16/16 * 1rem);
             position: absolute;
             top: 100%;
+            left: 0;
             z-index: -100;
             transform: scaleY(0);
             transform-origin: top;
             transition: transform .3s, visibility .3s, opacity .3s;
+
+            /* grid instead of block stacking so we can go multi-column; each column sizes to its own content */
+            display: grid;
+            grid-template-columns: repeat(var(--cs-drop-columns), max-content);
+            align-items: start;
         }
 
         .cs-drop-li {
@@ -901,6 +912,9 @@
             }
             &:nth-of-type(13) {
                 transition-delay: .65s;
+            }
+            &:nth-of-type(14) {
+                transition-delay: .7s;
             }
         }
 
