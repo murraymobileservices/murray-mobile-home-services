@@ -1,0 +1,590 @@
+---
+title: "Mobile Home Repair in Aripeka, FL"
+description: "Salt water from a storm surge keeps working on a manufactured home long after the floor above dries out. Murray Mobile Home Services handles mobile home repair in Aripeka, FL: corroded anchors, wet subfloors, skirting and the paperwork a rebuild needs."
+permalink: "/aripeka-fl/"
+tags: "sitemap"
+---
+
+{% extends "layouts/base.html" %}
+
+{% block head %}
+    <!-- Critical styles are loaded first -->
+    <link rel="stylesheet" href="/assets/css/critical.css" />
+
+    {% if client.isProduction %}
+        <link rel="preload" href="/assets/css/local.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript>
+            <link rel="stylesheet" href="/assets/css/local.css">
+        </noscript>
+    {% else %}
+        <link rel="stylesheet" href="/assets/css/local.css" />
+    {% endif %}
+
+{% endblock %}
+
+{% block body %}
+
+<!-- ============================================ -->
+<!--                     Hero                     -->
+<!-- ============================================ -->
+
+<section id="hero-1946">
+    <div class="cs-container">
+        <div class="cs-content">
+            <h1 class="cs-title">Mobile Home Repair in Aripeka, FL</h1>
+            <div class="cs-flex">
+                <p class="cs-text">At Murray Mobile Home Services, mobile home repair in Aripeka covers storm-surge recovery, foundation and anchor work, subfloors, skirting and plumbing. It also covers the HUD and FHA records a rebuild or sale requires. Aripeka sits 3 feet above sea level around a tidal creek, which means a flooded home here has been soaked in salt water. The steel, straps and insulation underneath keep corroding or holding moisture long after the floor above looks dry.</p>
+                <a href="tel:{{client.phoneForTel}}" class="cs-button-solid">Call About Water Damage: {{client.phoneFormatted}}</a>
+            </div>
+        </div>
+        <picture class="cs-picture">
+            <!-- Mobile Image -->
+            <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | avif %}" type="image/avif">
+            <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | webp %}" type="image/webp">
+            <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | jpeg %}" type="image/jpeg">
+            <!-- Tablet Image -->
+            <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | avif %}" type="image/avif">
+            <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | webp %}" type="image/webp">
+            <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | jpeg %}" type="image/jpeg">
+            <!-- Desktop Image -->
+            <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | avif %}" type="image/avif">
+            <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | webp %}" type="image/webp">
+            <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | jpeg %}" type="image/jpeg">
+            <img src="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | jpeg %}" alt="Crawl Space" width="1280" height="510" loading="lazy" decoding="async" aria-hidden="true">
+        </picture>
+    </div>
+</section>
+
+
+<!-- ============================================ -->
+<!--                    Services                  -->
+<!-- ============================================ -->
+
+<section id="services-1254">
+    <div class="cs-container">
+        <div class="cs-content">
+            <div class="cs-flex-group">
+                <span class="cs-topper">Our Services</span>
+                <h2 class="cs-title">Mobile Home Repair in Aripeka After the Water Recedes</h2>
+            </div>
+            <p class="cs-text">
+                At Murray Mobile Home Services, we repair manufactured homes in Aripeka that have taken on water, wind or years of salt air. The services below follow what tidal water and salt air leave behind.
+            </p>
+        </div>
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <a href="/mobile-home-foundation-repair/" class="cs-link">
+                    <h3 class="cs-h3">Foundation Repair</h3>
+                    <p class="cs-item-text">
+                        Floodwater moving through a crawlspace can undercut pads and push blocks off their footing. Salt water leaves the sand soft long after it drains. Each pier gets checked for tilt, shifted pads and washed-out bases before the home carries full weight again.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/foundation-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/foundation-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/foundation-repair.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A spacious room featuring a black ceiling and a ladder positioned against one wall." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-leveling/" class="cs-link">
+                    <h3 class="cs-h3">Mobile Home Leveling</h3>
+                    <p class="cs-item-text">
+                        A home that sat in water often settles unevenly as the ground dries. Leveling after a flood waits until the soil has firmed, because earlier adjustments drift back.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-leveling.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-leveling.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/mobile-home-leveling.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A room filled with various pipes and ducts, showcasing industrial infrastructure and ventilation systems." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-engineer-reports/" class="cs-link">
+                    <h3 class="cs-h3">Engineer Reports</h3>
+                    <p class="cs-item-text">
+                        After flooding, an insurer or a lender may want a structural engineer to say the frame and piers are sound. The letter turns "it looks fine" into a document either one will accept.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/engineer-report.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/engineer-report.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/engineer-report.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="mobile home engineer report" width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-hud-fha-compliance/" class="cs-link">
+                    <h3 class="cs-h3">HUD &amp; FHA Compliance</h3>
+                    <p class="cs-item-text">
+                        A flood-damaged home still needs its HUD label and data plate to sell on FHA terms. Water can lift or stain both. Locating them before listing means a missing label gets sorted out while documents are still easy to gather.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/hud-fha.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/hud-fha.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/hud-fha.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A metal bar positioned beneath a concrete slab, illustrating structural support and construction elements." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-anchoring-protection/" class="cs-link">
+                    <h3 class="cs-h3">Hurricane Protection</h3>
+                    <p class="cs-item-text">
+                        Storm surge and wind arrive together on this coast. Surge can float or shift a home off its piers. Straps carry load in more than one direction. Replaced straps and anchors give a home more to hold against.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/hurricane-protection.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/hurricane-protection.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/hurricane-protection.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A man repairs a truck while a crane is positioned nearby, assisting with the maintenance work." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-anchoring-protection/" class="cs-link">
+                    <h3 class="cs-h3">Anchor Installation</h3>
+                    <p class="cs-item-text">
+                        Salt water corrodes galvanized anchors and strap buckles faster than rain does. An anchor that passed a look last year can be thin at the joint now. Corroded ones get replaced rather than painted over.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/anchor-protection.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/anchor-protection.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/anchor-protection.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A metal beam securely fastened to a wall, showcasing structural support and industrial design." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-skirting/" class="cs-link">
+                    <h3 class="cs-h3">Skirting</h3>
+                    <p class="cs-item-text">
+                        Salt air eats cheap fasteners and warps vinyl. Replacement panels go up with corrosion-resistant fasteners and keep vents open so water drains through.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-skirting.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-skirting.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/mobile-home-skirting.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A man in a yellow shirt constructs a wooden structure, focused on his task in a well-lit environment." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-underpinning/" class="cs-link">
+                    <h3 class="cs-h3">Underpinning</h3>
+                    <p class="cs-item-text">
+                        A block perimeter handles wave and current better than panels. It still needs openings. Rising water has to pass through rather than lean on the wall.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-underpinning.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-underpinning.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/mobile-home-underpinning.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A metal platform situated beneath a roof, featuring a sturdy metal bar for support." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-crawlspace-repair/" class="cs-link">
+                    <h3 class="cs-h3">Crawlspace Repair</h3>
+                    <p class="cs-item-text">
+                        Silt, salt and debris left by floodwater keep working on the underside of the home. Cleanout and repair come before new insulation goes in. Insulation over a wet crawlspace fails again.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-crawlspace.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-crawlspace.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/mobile-home-crawlspace.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A room filled with dirt and debris, showcasing an unkempt and cluttered environment." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-vapor-barrier/" class="cs-link">
+                    <h3 class="cs-h3">Vapor Barriers</h3>
+                    <p class="cs-item-text">
+                        A new ground sheet over damp sand does little. The crawlspace has to drain and dry first. Then the sheet goes down with sealed seams and edges.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/vapor-barrier.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/vapor-barrier.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/vapor-barrier.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A kitchen featuring wooden floors and a microwave, showcasing a warm and inviting cooking space." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-floor-repair/" class="cs-link">
+                    <h3 class="cs-h3">Floor Repair</h3>
+                    <p class="cs-item-text">
+                        Floors that came through a flood often hide the damage. Vinyl looks fine on top while the board under it swells. A moisture meter finds the real boundary of the damage.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A metal pipe is securely fastened to the underside of a bed frame, providing structural support." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-floor-repair/" class="cs-link">
+                    <h3 class="cs-h3">Subfloor Repair</h3>
+                    <p class="cs-item-text">
+                        Flood-soaked subfloor holds salt and moisture and turns soft. Moisture-rated plywood with sealed edges gives a floor that holds up the next time water comes.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A metal pipe is securely fastened to the underside of a bed frame, providing structural support." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-plumbing-and-leak-repair/" class="cs-link">
+                    <h3 class="cs-h3">Plumbing &amp; Leak Repair</h3>
+                    <p class="cs-item-text">
+                        Salt water corrodes metal fittings and floodwater pushes silt into drains. Supply lines get pressure-tested after a flood and drains get flushed before anything is reconnected.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/plumbing-and-leak-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/plumbing-and-leak-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/plumbing-and-leak-repair.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A room featuring a broken window and a damaged air conditioner, highlighting signs of neglect and disrepair." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-door-replacements/" class="cs-link">
+                    <h3 class="cs-h3">Door Replacement</h3>
+                    <p class="cs-item-text">
+                        Doors that sat in water swell and stay out of square. A replacement fitted to the opening ends the daily fight with a sticking latch.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-door-replacement.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-door-replacement.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/mobile-home-door-replacement.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A man stands in front of a house, holding a piece of wood, with a focused expression on his face." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-windows/" class="cs-link">
+                    <h3 class="cs-h3">Window Replacement</h3>
+                    <p class="cs-item-text">
+                        Salt spray fogs glass and eats at frames. Replacement windows with corrosion-resistant hardware last longer on a coast like this one.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/window_repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/window_repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/window_repair.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A room featuring a broken window and a damaged door, highlighting signs of neglect and disrepair." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-remodeling/" class="cs-link">
+                    <h3 class="cs-h3">Remodeling</h3>
+                    <p class="cs-item-text">
+                        A rebuild after flood damage can change the plan instead of copying it. Outlets and wiring can move higher. Materials that tolerate moisture can replace the ones that failed.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/remodeling.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/remodeling.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/remodeling.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="mobile home remodeling Aripeka FL" width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-duct-repair/" class="cs-link">
+                    <h3 class="cs-h3">Duct Repair</h3>
+                    <p class="cs-item-text">
+                        Floodwater and salt wreck flexible duct and its metal fittings. A wet duct can hold moisture and mold. A new run beats trying to dry the old one.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/duct-space.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/duct-space.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/duct-space.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="a duct in a mobile home" width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!--                  Side By Side                -->
+<!-- ============================================ -->
+
+<section id="sbs-2295">
+    <div class="cs-container">
+        <div class="cs-image-group">
+            <!--Main Image-->
+            <div class="cs-picture-wrapper1">
+                <picture class="cs-picture cs-picture1">
+                    <!-- Mobile Image -->
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | avif %}" type="image/avif">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | webp %}" type="image/webp">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | jpeg %}" type="image/jpeg">
+                    <!-- Tablet Image -->
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | avif %}" type="image/avif">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | webp %}" type="image/webp">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | jpeg %}" type="image/jpeg">
+                    <!-- Desktop Image -->
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | avif %}" type="image/avif">
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | webp %}" type="image/webp">
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | jpeg %}" type="image/jpeg">
+                    <img src="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | jpeg %}" alt="" width="272" height="337" loading="lazy" decoding="async" aria-hidden="true">
+                </picture>
+                <span class="cs-tag">Before</span>
+            </div>
+            <!--Small Image-->
+            <div class="cs-picture-wrapper2">
+                <picture class="cs-picture cs-picture2">
+                    <!-- Mobile Image -->
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | avif %}" type="image/avif">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | webp %}" type="image/webp">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | jpeg %}" type="image/jpeg">
+                    <!-- Tablet Image -->
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | avif %}" type="image/avif">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | webp %}" type="image/webp">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | jpeg %}" type="image/jpeg">
+                    <!-- Desktop Image -->
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | avif %}" type="image/avif">
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | webp %}" type="image/webp">
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | jpeg %}" type="image/jpeg">
+                    <img src="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | jpeg %}" alt="" width="243" height="367" loading="lazy" decoding="async" aria-hidden="true">
+                </picture>
+                <span class="cs-tag">After</span>
+            </div>
+            <img class="cs-arrow" loading="lazy" decoding="async" src="/assets/svgs/arrow.svg" alt="arrow" width="148" height="54">
+        </div>
+        <div class="cs-content">
+            <span class="cs-topper">OUR WORK</span>
+            <h2 class="cs-title">Dry on Top, Wet Underneath</h2>
+            <p class="cs-text">
+                Hurricane Helene's surge flooded homes across Aripeka in 2024. Water that reaches a manufactured home rarely leaves a mark visible from inside. The floor can look sound while the insulation beneath it holds salt and moisture.
+            </p>
+            <p class="cs-text">
+                The tidal creek and marsh around Aripeka keep moisture close. Without an underside inspection, the damage surfaces months later as a musty smell, a soft floor or a door that sticks.
+            </p>
+            <p class="cs-text">
+                Murray Mobile Home Services handles flood-damaged manufactured homes for owners and agents along the Nature Coast, Aripeka included.
+            </p>
+            <a href="tel:{{client.phoneForTel}}" class="cs-button-solid">Ask What Is Under Your Floor</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!--                Side By Side                  -->
+<!-- ============================================ -->
+
+<section id="sbs-691">
+    <div class="cs-container">
+        <div class="cs-image-group">
+            <!--Main Image-->
+            <picture class="cs-picture cs-picture1">
+                <!-- Mobile Image -->
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | avif %}" type="image/avif">
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | webp %}" type="image/webp">
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | jpeg %}" type="image/jpeg">
+                <!-- Tablet Image -->
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | avif %}" type="image/avif">
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | webp %}" type="image/webp">
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | jpeg %}" type="image/jpeg">
+                <!-- Desktop Image -->
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | avif %}" type="image/avif">
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | webp %}" type="image/webp">
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | jpeg %}" type="image/jpeg">
+                <img src="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | jpeg %}" alt="crawlspace structural adjustment Aripeka FL" width="542" height="647" loading="lazy" decoding="async" aria-hidden="true">
+            </picture>
+            <!--Small Image-->
+            <picture class="cs-picture cs-picture2">
+                <!-- Mobile Image -->
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | avif %}" type="image/avif">
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | webp %}" type="image/webp">
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | jpeg %}" type="image/jpeg">
+                <!-- Tablet Image -->
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | avif %}" type="image/avif">
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | webp %}" type="image/webp">
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | jpeg %}" type="image/jpeg">
+                <!-- Desktop Image -->
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | avif %}" type="image/avif">
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | webp %}" type="image/webp">
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | jpeg %}" type="image/jpeg">
+                <img src="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | jpeg %}" alt="mobile home tie-down anchor setup Aripeka FL" width="413" height="493" loading="lazy" decoding="async" aria-hidden="true">
+            </picture>
+        </div>
+        <div class="cs-content">
+            <span class="cs-topper">Featured Service</span>
+            <h2 class="cs-title">Rebuilding the Underside of <span class="cs-color">Aripeka's Surge-Hit Homes</span></h2>
+            <p class="cs-text">
+                Gulf floodwater is salt water. Rain flooding is not. Salt keeps attacking steel frames, strap hardware and fasteners long after the water drains away.
+            </p>
+            <p class="cs-text">
+                Insulation under the floor soaks up salt along with the water. It stays damp, rots the floor above and holds odor. A crawlspace that looks drained can still be soaking its own ceiling.
+            </p>
+            <p class="cs-text">
+                A sound rebuild strips the wet insulation, replaces corroded hardware, checks the frame and finishes with a new moisture barrier, in that order. Done that way, the underside stays dry afterward.
+            </p>
+            <a href="tel:{{client.phoneForTel}}" class="cs-button-solid">Request a Salt-Damage Check</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!--                 Why Choose                   -->
+<!-- ============================================ -->
+
+<section id="why-choose-892">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">WHY US</span>
+            <h2 class="cs-title">What 320 Residents and One Creek Mean for a Repair</h2>
+            <p class="cs-text">
+                Aripeka is small, low and split between two counties. Each of those facts changes how a repair gets planned.
+            </p>
+        </div>
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <img class="cs-icon" src="/assets/svgs/map.svg" loading="lazy" decoding="async" alt="icon" width="48" height="48" aria-hidden="true">
+                <div class="cs-text-group">
+                    <h3 class="cs-h3">Two Counties on One Coastline</h3>
+                    <p class="cs-item-text">
+                        Aripeka sits across the Pasco and Hernando line. Which county reviews a repair depends on which side the lot falls. Murray Mobile Home Services confirms the right office first so paperwork doesn't land in the wrong one.
+                    </p>
+                </div>
+            </li>
+            <li class="cs-item">
+                <img class="cs-icon" src="/assets/svgs/person-using-shovel.svg" loading="lazy" decoding="async" alt="icon" width="48" height="48" aria-hidden="true">
+                <div class="cs-text-group">
+                    <h3 class="cs-h3">A Road That Floods</h3>
+                    <p class="cs-item-text">
+                        County Road 595 is the main route through Aripeka. It floods often and carries two names: Aripeka Road in Pasco and Osowaw Boulevard in Hernando. Visits get scheduled around tides and rain so a crew doesn't meet a closed road.
+                    </p>
+                </div>
+            </li>
+            <li class="cs-item">
+                <img class="cs-icon" src="/assets/svgs/star-with-circle.svg" loading="lazy" decoding="async" alt="icon" width="48" height="48" aria-hidden="true">
+                <div class="cs-text-group">
+                    <h3 class="cs-h3">Recovery in the Right Order</h3>
+                    <p class="cs-item-text">
+                        Repairs after a surge follow an order: dry, clean, rebuild the structure and then finish. Skipping ahead puts new flooring over wet material.
+                    </p>
+                </div>
+            </li>
+        </ul>
+        <a href="/about/" class="cs-button-solid">See Who Works on Your Home</a>
+    </div>
+</section>
+
+
+<!-- ============================================ -->
+<!--               Nearby Locations               -->
+<!-- ============================================ -->
+
+<section id="services-1304">
+    <div class="cs-container">
+        <div class="cs-content">
+            <div class="cs-flex-group">
+                <span class="cs-topper">Service Areas</span>
+                <h2 class="cs-title">Down the Coast From Aripeka</h2>
+            </div>
+            <p class="cs-text">
+                US-19 carries Aripeka south into the Pasco County communities where Murray Mobile Home Services works.
+            </p>
+        </div>
+        <ul class="cs-card-group">
+
+            <!-- LIVE LOCATIONS -->
+
+            <li class="cs-item">
+                <a href="/hudson-fl/" class="cs-link">
+                    <img class="cs-icon" src="/assets/svgs/map.svg" loading="lazy" decoding="async" alt="icon" width="40" height="40" aria-hidden="true">
+                    <h3 class="cs-h3">Hudson</h3>
+                    <p class="cs-item-text">
+                        The next community south, and home to the office.
+                    </p>
+                </a>
+            </li>
+            <li class="cs-item">
+                <a href="/bayonet-point-fl/" class="cs-link">
+                    <img class="cs-icon" src="/assets/svgs/map.svg" loading="lazy" decoding="async" alt="icon" width="40" height="40" aria-hidden="true">
+                    <h3 class="cs-h3">Bayonet Point</h3>
+                    <p class="cs-item-text">
+                        Further down the coast, past Hudson.
+                    </p>
+                </a>
+            </li>
+
+                        <li class="cs-item">
+                <a href="/hernando-beach-fl/" class="cs-link">
+                    <img class="cs-icon" src="/assets/svgs/map.svg" loading="lazy" decoding="async" alt="icon" width="40" height="40" aria-hidden="true">
+                    <h3 class="cs-h3">Hernando Beach</h3>
+                    <p class="cs-item-text">
+                        Just north across the county line, on the same coast.
+                    </p>
+                </a>
+            </li>
+            
+        </ul>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!--                   Reviews                    -->
+<!-- ============================================ -->
+
+<section id="reviews-1672">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">Testimonials</span>
+            <h2 class="cs-title">In Customers' Words</h2>
+        </div>
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile" src="/assets/svgs/google-review.svg" decoding="async" alt="google logo" width="50" height="50" aria-hidden="true" loading="lazy">
+                    </picture>
+                    <span class="cs-name">
+                        Travis
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+                <div class="wrapper">
+                    <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
+                    <p class="cs-review">
+                        *Recommended* Thanks to the team at Murray! I'm very pleased I gave them a call. Mr Murray provided us with an excellent, no-nonsense estimate and finished with professional execution. He even took pictures of the underneath so I knew it was done well. The work was clean and they left the site neat. A+
+                    </p>
+                </div>
+                <img class="cs-quote" aria-hidden="true" src="/assets/svgs/quote.svg" decoding="async" alt="quote icon" width="120" height="99">
+            </li>
+            <li class="cs-item">
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile" src="/assets/svgs/google-review.svg" decoding="async" alt="google logo" width="50" height="50" aria-hidden="true" loading="lazy">
+                    </picture>
+                    <span class="cs-name">
+                        William S
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+                <div class="wrapper">
+                    <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
+                    <p class="cs-review">
+                        thse guys are awesome, helped out when my trailer was torn up. they ripped up the old flooring, put new stuff down, and even threw in some drywall repair despite saying they don't typicallt offer it. emmit and chris really work within your budget and try to help you out as much as they can. fantastic company, i will be coming back.
+                    </p>
+                </div>
+                <img class="cs-quote" aria-hidden="true" src="/assets/svgs/quote.svg" decoding="async" alt="quote icon" width="120" height="99">
+            </li>
+            <li class="cs-item">
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile" src="/assets/svgs/google-review.svg" decoding="async" alt="google logo" width="50" height="50" aria-hidden="true" loading="lazy">
+                    </picture>
+                    <span class="cs-name">
+                        Ave G
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+                <div class="wrapper">
+                    <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
+                    <p class="cs-review">
+                        Emmit is an upstanding guy. When he came out to level my home, he let me know that several of my supports were leaning over. He replaced all of them including new wooden shims under the same price as the original levelling service. For a trailer owner on a budget, this is the best bang for your buck.
+                    </p>
+                </div>
+                <img class="cs-quote" aria-hidden="true" src="/assets/svgs/quote.svg" decoding="async" alt="quote icon" width="120" height="99">
+            </li>
+        </ul>
+    </div>
+</section>
+
+    {% include 'sections/cta.html' %}
+{% endblock %}

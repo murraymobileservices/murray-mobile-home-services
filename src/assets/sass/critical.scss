@@ -44,6 +44,10 @@
             z-index: 1;
         }
 
+        .cs-item-link {
+            text-decoration: none;
+        }
+
         .cs-flex {
             /* prevents flexbox from squishing it */
             flex: none;

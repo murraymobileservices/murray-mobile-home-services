@@ -809,7 +809,7 @@
     #cs-navigation {
         .cs-dropdown {
             /* default column count - override per instance with --cs-drop-columns, e.g. style="--cs-drop-columns: 2;" */
-            --cs-drop-columns: 1;
+            --cs-drop-columns: 4;
 
             position: relative;
             &:hover {

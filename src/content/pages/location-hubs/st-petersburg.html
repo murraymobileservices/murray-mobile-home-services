@@ -1,0 +1,608 @@
+---
+title: "Mobile Home Repair in St. Petersburg, FL"
+description: "St. Petersburg gets more direct sunshine than almost anywhere in the country. That wears down skirting, straps and vapor barriers faster than most homeowners expect. Murray Mobile Home Services handles the foundation, anchoring and compliance work that wear creates, from Americana Cove to Pelican Palms Village."
+permalink: "/st-petersburg-fl/"
+tags: "sitemap"
+---
+
+{% extends "layouts/base.html" %}
+
+{% block head %}
+    <!-- Critical styles are loaded first -->
+    <link rel="stylesheet" href="/assets/css/critical.css" />
+
+    {% if client.isProduction %}
+        <link rel="preload" href="/assets/css/local.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript>
+            <link rel="stylesheet" href="/assets/css/local.css">
+        </noscript>
+    {% else %}
+        <link rel="stylesheet" href="/assets/css/local.css" />
+    {% endif %}
+
+{% endblock %}
+
+{% block body %}
+
+<!-- ============================================ -->
+<!--                     Hero                     -->
+<!-- ============================================ -->
+
+<section id="hero-1946">
+    <div class="cs-container">
+        <div class="cs-content">
+            <h1 class="cs-title">Mobile Home Repair in St. Petersburg, FL</h1>
+            <div class="cs-flex">
+                <p class="cs-text">Murray Mobile Home Services repairs foundations, resets anchors, replaces skirting and clears the compliance paperwork a sale or lender requires on manufactured homes in St. Petersburg. Sun-baked straps and brittle skirting panels rarely fail all at once. They weaken a little every year until a storm or a routine inspection finds the weak point first.</p>
+                <a href="tel:{{client.phoneForTel}}" class="cs-button-solid">Ring the Office: {{client.phoneFormatted}}</a>
+            </div>
+        </div>
+        <picture class="cs-picture">
+            <!-- Mobile Image -->
+            <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | avif %}" type="image/avif">
+            <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | webp %}" type="image/webp">
+            <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | jpeg %}" type="image/jpeg">
+            <!-- Tablet Image -->
+            <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | avif %}" type="image/avif">
+            <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | webp %}" type="image/webp">
+            <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | jpeg %}" type="image/jpeg">
+            <!-- Desktop Image -->
+            <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | avif %}" type="image/avif">
+            <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | webp %}" type="image/webp">
+            <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | jpeg %}" type="image/jpeg">
+            <img src="{% getUrl '/assets/images/crawl-space.jpg' | resize({ width: 1280, height: 510}) | jpeg %}" alt="Crawl Space" width="1280" height="510" loading="lazy" decoding="async" aria-hidden="true">
+        </picture>
+    </div>
+</section>
+
+
+<!-- ============================================ -->
+<!--                    Services                  -->
+<!-- ============================================ -->
+
+<section id="services-1254">
+    <div class="cs-container">
+        <div class="cs-content">
+            <div class="cs-flex-group">
+                <span class="cs-topper">Our Services</span>
+                <h2 class="cs-title">Keeping St. Petersburg's Manufactured Homes Sound</h2>
+            </div>
+            <p class="cs-text">
+                Murray Mobile Home Services handles foundation resets, leveling, anchoring, skirting and compliance paperwork for homeowners from gated waterfront communities like Americana Cove to inland 55+ parks like Pelican Palms Village. Here's the work that keeps us busiest.
+            </p>
+        </div>
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <a href="/mobile-home-foundation-repair/" class="cs-link">
+                    <h3 class="cs-h3">Foundation Repair</h3>
+                    <p class="cs-item-text">
+                        A pier that's shifted shows up as a dip in the floor directly above it. We reset or replace it and check the neighboring supports while we're under there.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/foundation-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/foundation-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/foundation-repair.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A spacious room featuring a black ceiling and a ladder positioned against one wall." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-leveling/" class="cs-link">
+                    <h3 class="cs-h3">Mobile Home Leveling</h3>
+                    <p class="cs-item-text">
+                        Cabinet doors that swing open on their own or windows that stick are usually a leveling problem, not a carpentry one. We correct the level and find what knocked it off in the first place.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-leveling.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-leveling.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/mobile-home-leveling.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A room filled with various pipes and ducts, showcasing industrial infrastructure and ventilation systems." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-engineer-reports/" class="cs-link">
+                    <h3 class="cs-h3">Engineer Reports</h3>
+                    <p class="cs-item-text">
+                        Financing on a manufactured home almost always hinges on a signed foundation report. We arrange the visit and fix anything it flags before your closing date is at risk.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/engineer-report.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/engineer-report.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/engineer-report.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="mobile home engineer report" width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-hud-fha-compliance/" class="cs-link">
+                    <h3 class="cs-h3">HUD &amp; FHA Compliance</h3>
+                    <p class="cs-item-text">
+                        Manufactured homes have to meet federal standards for how they're anchored and supported. When a home falls short, we correct it so nothing holds up your paperwork later.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/hud-fha.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/hud-fha.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/hud-fha.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A metal bar positioned beneath a concrete slab, illustrating structural support and construction elements." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-anchoring-protection/" class="cs-link">
+                    <h3 class="cs-h3">Hurricane Protection</h3>
+                    <p class="cs-item-text">
+                        Straps and buckles left in direct sun for years turn brittle well before they look worn. We test the rated strength of yours and replace what's dropped below standard.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/hurricane-protection.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/hurricane-protection.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/hurricane-protection.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A man repairs a truck while a crane is positioned nearby, assisting with the maintenance work." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-anchoring-protection/" class="cs-link">
+                    <h3 class="cs-h3">Anchor Installation</h3>
+                    <p class="cs-item-text">
+                        An anchor that's corroded or worked loose leaves your home relying on fewer tie-downs than the day it was installed. We replace it in a single visit.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/anchor-protection.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/anchor-protection.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/anchor-protection.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A metal beam securely fastened to a wall, showcasing structural support and industrial design." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-skirting/" class="cs-link">
+                    <h3 class="cs-h3">Skirting</h3>
+                    <p class="cs-item-text">
+                        Vinyl skirting exposed to constant sun cracks and fades years before it fails outright. We replace it with panels rated to hold color and shape longer under that exposure.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-skirting.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-skirting.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/mobile-home-skirting.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A man in a yellow shirt constructs a wooden structure, focused on his task in a well-lit environment." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-underpinning/" class="cs-link">
+                    <h3 class="cs-h3">Underpinning</h3>
+                    <p class="cs-item-text">
+                        Underpinning replaces skirting panels with a brick or block perimeter that won't fade or crack in direct sun. Some parks ask for it specifically once panel skirting starts failing.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-underpinning.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-underpinning.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/mobile-home-underpinning.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A metal platform situated beneath a roof, featuring a sturdy metal bar for support." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-crawlspace-repair/" class="cs-link">
+                    <h3 class="cs-h3">Crawlspace Repair</h3>
+                    <p class="cs-item-text">
+                        Most homeowners have never looked underneath their own home. We handle whatever's down there, from pest damage to soaked insulation to structural rot.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-crawlspace.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-crawlspace.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/mobile-home-crawlspace.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A room filled with dirt and debris, showcasing an unkempt and cluttered environment." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-vapor-barrier/" class="cs-link">
+                    <h3 class="cs-h3">Vapor Barriers</h3>
+                    <p class="cs-item-text">
+                        A torn vapor barrier lets ground moisture rise straight into the crawlspace. On a peninsula surrounded by bay water on three sides, that moisture is never far away, so we replace it before it reaches your subfloor.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/vapor-barrier.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/vapor-barrier.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/vapor-barrier.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A kitchen featuring wooden floors and a microwave, showcasing a warm and inviting cooking space." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-floor-repair/" class="cs-link">
+                    <h3 class="cs-h3">Floor Repair</h3>
+                    <p class="cs-item-text">
+                        A floor that flexes underfoot has almost always taken on water somewhere below the surface. We remove the damaged section and rebuild it to match the surrounding height.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A metal pipe is securely fastened to the underside of a bed frame, providing structural support." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-floor-repair/" class="cs-link">
+                    <h3 class="cs-h3">Subfloor Repair</h3>
+                    <p class="cs-item-text">
+                        Older homes here were often built with particle board under the flooring, which breaks down fast once it's wet. We tear it out and rebuild with plywood suited to the climate.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/floor-repair.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A metal pipe is securely fastened to the underside of a bed frame, providing structural support." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-plumbing-and-leak-repair/" class="cs-link">
+                    <h3 class="cs-h3">Plumbing &amp; Leak Repair</h3>
+                    <p class="cs-item-text">
+                        Polybutylene pipe from the 70s and 80s is prone to splitting without warning after decades in the ground. We check for it and replace what's still in place.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/plumbing-and-leak-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/plumbing-and-leak-repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/plumbing-and-leak-repair.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A room featuring a broken window and a damaged air conditioner, highlighting signs of neglect and disrepair." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-door-replacements/" class="cs-link">
+                    <h3 class="cs-h3">Door Replacement</h3>
+                    <p class="cs-item-text">
+                        Sun and heat warp manufactured home doors faster than a standard house door. The odd sizing also means a box-store replacement rarely fits anyway, so we bring one sized correctly and built for the exposure.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-door-replacement.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/mobile-home-door-replacement.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/mobile-home-door-replacement.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A man stands in front of a house, holding a piece of wood, with a focused expression on his face." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-windows/" class="cs-link">
+                    <h3 class="cs-h3">Window Replacement</h3>
+                    <p class="cs-item-text">
+                        UV exposure breaks down window seals years before the glass itself shows any wear. We measure your actual opening and fit a replacement built to last longer under that sun.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/window_repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/window_repair.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/window_repair.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="A room featuring a broken window and a damaged door, highlighting signs of neglect and disrepair." width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-remodeling/" class="cs-link">
+                    <h3 class="cs-h3">Remodeling</h3>
+                    <p class="cs-item-text">
+                        New flooring or cabinets installed over a weak structure won't stay level for long. We correct the structure underneath first, then move on to the finish work.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/remodeling.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/remodeling.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/remodeling.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="mobile home remodeling St. Petersburg FL" width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+            <li class="cs-item">
+                <a href="/mobile-home-duct-repair/" class="cs-link">
+                    <h3 class="cs-h3">Duct Repair</h3>
+                    <p class="cs-item-text">
+                        Flexible duct running through the crawlspace tears more easily than most homeowners realize. A torn section usually shows up as one room that never quite cools down.
+                    </p>
+                </a>
+                <picture class="cs-item-background">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/service-images/duct-space.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <source media="(min-width: 601px)" srcset="{% getUrl '/assets/images/service-images/duct-space.jpg' | resize({ width: 413, height: 374}) | avif %}" type="image/avif">
+                    <img decoding="async" src="{% getUrl '/assets/images/service-images/duct-space.jpg' | resize({ width: 413, height: 374}) | jpeg %}" alt="a duct in a mobile home" width="413" height="374" aria-hidden="true">
+                </picture>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!--                  Side By Side                -->
+<!-- ============================================ -->
+
+<section id="sbs-2295">
+    <div class="cs-container">
+        <div class="cs-image-group">
+            <!--Main Image-->
+            <div class="cs-picture-wrapper1">
+                <picture class="cs-picture cs-picture1">
+                    <!-- Mobile Image -->
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | avif %}" type="image/avif">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | webp %}" type="image/webp">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | jpeg %}" type="image/jpeg">
+                    <!-- Tablet Image -->
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | avif %}" type="image/avif">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | webp %}" type="image/webp">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | jpeg %}" type="image/jpeg">
+                    <!-- Desktop Image -->
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | avif %}" type="image/avif">
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | webp %}" type="image/webp">
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | jpeg %}" type="image/jpeg">
+                    <img src="{% getUrl '/assets/images/before.jpg' | resize({ width: 272, height: 337}) | jpeg %}" alt="" width="272" height="337" loading="lazy" decoding="async" aria-hidden="true">
+                </picture>
+                <span class="cs-tag">Before</span>
+            </div>
+            <!--Small Image-->
+            <div class="cs-picture-wrapper2">
+                <picture class="cs-picture cs-picture2">
+                    <!-- Mobile Image -->
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | avif %}" type="image/avif">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | webp %}" type="image/webp">
+                    <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | jpeg %}" type="image/jpeg">
+                    <!-- Tablet Image -->
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | avif %}" type="image/avif">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | webp %}" type="image/webp">
+                    <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | jpeg %}" type="image/jpeg">
+                    <!-- Desktop Image -->
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | avif %}" type="image/avif">
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | webp %}" type="image/webp">
+                    <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | jpeg %}" type="image/jpeg">
+                    <img src="{% getUrl '/assets/images/after.jpg' | resize({ width: 243, height: 367}) | jpeg %}" alt="" width="243" height="367" loading="lazy" decoding="async" aria-hidden="true">
+                </picture>
+                <span class="cs-tag">After</span>
+            </div>
+            <img class="cs-arrow" loading="lazy" decoding="async" src="/assets/svgs/arrow.svg" alt="arrow" width="148" height="54">
+        </div>
+        <div class="cs-content">
+            <span class="cs-topper">OUR WORK</span>
+            <h2 class="cs-title">From Damaged to Move-In Ready</h2>
+            <p class="cs-text">
+                One recent visit turned into three separate fixes on the same home: skirting replaced along the base, a deck rebuilt with proper safety railing and a door swapped for one that closes flush against the frame. The home arrived in rough shape and left in a condition the owner could live in without a second thought.
+            </p>
+            <p class="cs-text">
+                Every home shows up with a different combination of problems once you're underneath it. A pier reset here, a vapor barrier that's let years of moisture into the subfloor there, sometimes only a short list of compliance items a lender flagged before closing. Whatever it turns out to be, one technician sees the job through from the first visit to the last, with no crew swap partway through.
+            </p>
+            <p class="cs-text">
+                Murray Mobile Home Services has handled work like this hundreds of times for homeowners and real estate professionals across Pinellas County and the wider Tampa Bay area, St. Petersburg included.
+            </p>
+            <a href="tel:{{client.phoneForTel}}" class="cs-button-solid">Let Us Take a Look</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!--                Side By Side                  -->
+<!-- ============================================ -->
+
+<section id="sbs-691">
+    <div class="cs-container">
+        <div class="cs-image-group">
+            <!--Main Image-->
+            <picture class="cs-picture cs-picture1">
+                <!-- Mobile Image -->
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | avif %}" type="image/avif">
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | webp %}" type="image/webp">
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | jpeg %}" type="image/jpeg">
+                <!-- Tablet Image -->
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | avif %}" type="image/avif">
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | webp %}" type="image/webp">
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | jpeg %}" type="image/jpeg">
+                <!-- Desktop Image -->
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | avif %}" type="image/avif">
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | webp %}" type="image/webp">
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | jpeg %}" type="image/jpeg">
+                <img src="{% getUrl '/assets/images/crawlspace-structural-adjustment.webp' | resize({ width: 542, height: 647}) | jpeg %}" alt="crawlspace structural adjustment St. Petersburg FL" width="542" height="647" loading="lazy" decoding="async" aria-hidden="true">
+            </picture>
+            <!--Small Image-->
+            <picture class="cs-picture cs-picture2">
+                <!-- Mobile Image -->
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | avif %}" type="image/avif">
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | webp %}" type="image/webp">
+                <source media="(max-width: 600px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | jpeg %}" type="image/jpeg">
+                <!-- Tablet Image -->
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | avif %}" type="image/avif">
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | webp %}" type="image/webp">
+                <source media="(max-width: 1024px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | jpeg %}" type="image/jpeg">
+                <!-- Desktop Image -->
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | avif %}" type="image/avif">
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | webp %}" type="image/webp">
+                <source media="(min-width: 1025px)" srcset="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | jpeg %}" type="image/jpeg">
+                <img src="{% getUrl '/assets/images/trailer-stabilization-chain-setup.webp' | resize({ width: 413, height: 493}) | jpeg %}" alt="mobile home tie-down anchor setup St. Petersburg FL" width="413" height="493" loading="lazy" decoding="async" aria-hidden="true">
+            </picture>
+        </div>
+        <div class="cs-content">
+            <span class="cs-topper">Featured Service</span>
+            <h2 class="cs-title">Anchor Recertification for <span class="cs-color">St. Petersburg's Sun-Worn Homes</span></h2>
+            <p class="cs-text">
+                St. Petersburg holds the Guinness World Record for consecutive sunny days, a detail with a real cost attached to it. Tie-down straps and buckles rated for a certain number of years in the sun reach that limit faster here than almost anywhere else in Florida.
+            </p>
+            <p class="cs-text">
+                An engineer's report or lender inspection tests the rated strength of your anchoring system against current standards, not against how the straps look on the surface. A strap can appear intact and still test below what a sale or refinance requires.
+            </p>
+            <p class="cs-text">
+                We test your anchoring against that standard and replace anything that's fallen short before it holds up a closing or a renewal.
+            </p>
+            <a href="tel:{{client.phoneForTel}}" class="cs-button-solid">Book Your Recertification Visit</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!--                 Why Choose                   -->
+<!-- ============================================ -->
+
+<section id="why-choose-892">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">WHY US</span>
+            <h2 class="cs-title">The Sunniest City Wears On a Home Fast</h2>
+            <p class="cs-text">
+                St. Petersburg averages around 361 sunny days a year and once went 768 days straight without a fully cloudy one, a Guinness World Record that still stands. That much direct sun changes what fails first on a manufactured home.
+            </p>
+        </div>
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <img class="cs-icon" src="/assets/svgs/map.svg" loading="lazy" decoding="async" alt="icon" width="48" height="48" aria-hidden="true">
+                <div class="cs-text-group">
+                    <h3 class="cs-h3">UV Exposure Ages Materials Early</h3>
+                    <p class="cs-item-text">
+                        Skirting, tie-down straps and window seals break down under constant sun well before their expected lifespan runs out. We check for that early wear instead of assuming a component is fine because it isn't storm-damaged.
+                    </p>
+                </div>
+            </li>
+            <li class="cs-item">
+                <img class="cs-icon" src="/assets/svgs/person-using-shovel.svg" loading="lazy" decoding="async" alt="icon" width="48" height="48" aria-hidden="true">
+                <div class="cs-text-group">
+                    <h3 class="cs-h3">Waterfront Parks Play by Different Rules</h3>
+                    <p class="cs-item-text">
+                        A gated waterfront community like Americana Cove has different access hours and site rules than an inland park like Sunshine MHC. We confirm what a park allows before we schedule the work, not after.
+                    </p>
+                </div>
+            </li>
+            <li class="cs-item">
+                <img class="cs-icon" src="/assets/svgs/star-with-circle.svg" loading="lazy" decoding="async" alt="icon" width="48" height="48" aria-hidden="true">
+                <div class="cs-text-group">
+                    <h3 class="cs-h3">A Peninsula Surrounded by Bay Water</h3>
+                    <p class="cs-item-text">
+                        Roughly half of St. Petersburg's area is water, split across three sections of Tampa Bay plus the Gulf. Even homes set well back from the shoreline sit closer to a high water table than most homeowners assume.
+                    </p>
+                </div>
+            </li>
+        </ul>
+        <a href="/about/" class="cs-button-solid">Get the Full Picture</a>
+    </div>
+</section>
+
+
+<!-- ============================================ -->
+<!--               Nearby Locations               -->
+<!-- ============================================ -->
+
+<section id="services-1304">
+    <div class="cs-container">
+        <div class="cs-content">
+            <div class="cs-flex-group">
+                <span class="cs-topper">Service Areas</span>
+                <h2 class="cs-title">Elsewhere on the Peninsula</h2>
+            </div>
+            <p class="cs-text">
+                St. Petersburg sits within reach of several towns we already cover regularly. Here's where else we work.
+            </p>
+        </div>
+        <ul class="cs-card-group">
+
+            <!-- LIVE LOCATIONS -->
+
+            <li class="cs-item">
+                <a href="/clearwater-fl/" class="cs-link">
+                    <img class="cs-icon" src="/assets/svgs/map.svg" loading="lazy" decoding="async" alt="icon" width="40" height="40" aria-hidden="true">
+                    <h3 class="cs-h3">Clearwater</h3>
+                    <p class="cs-item-text">
+                        North up the peninsula, where the ground rises instead of staying flat.
+                    </p>
+                </a>
+            </li>
+            <li class="cs-item">
+                <a href="/safety-harbor-fl/" class="cs-link">
+                    <img class="cs-icon" src="/assets/svgs/map.svg" loading="lazy" decoding="async" alt="icon" width="40" height="40" aria-hidden="true">
+                    <h3 class="cs-h3">Safety Harbor</h3>
+                    <p class="cs-item-text">
+                        Further north on Old Tampa Bay, a straight run up US-19.
+                    </p>
+                </a>
+            </li>
+            <li class="cs-item">
+                <a href="/tampa-fl/" class="cs-link">
+                    <img class="cs-icon" src="/assets/svgs/map.svg" loading="lazy" decoding="async" alt="icon" width="40" height="40" aria-hidden="true">
+                    <h3 class="cs-h3">Tampa</h3>
+                    <p class="cs-item-text">
+                        Across the bay via the Howard Frankland or the Gandy Bridge.
+                    </p>
+                </a>
+            </li>
+
+                        <li class="cs-item">
+                <a href="/pinellas-park-fl/" class="cs-link">
+                    <img class="cs-icon" src="/assets/svgs/map.svg" loading="lazy" decoding="async" alt="icon" width="40" height="40" aria-hidden="true">
+                    <h3 class="cs-h3">Pinellas Park</h3>
+                    <p class="cs-item-text">
+                        Bordering St. Petersburg directly to the north.
+                    </p>
+                </a>
+            </li>
+            <li class="cs-item">
+                <a href="/gulfport-fl/" class="cs-link">
+                    <img class="cs-icon" src="/assets/svgs/map.svg" loading="lazy" decoding="async" alt="icon" width="40" height="40" aria-hidden="true">
+                    <h3 class="cs-h3">Gulfport</h3>
+                    <p class="cs-item-text">
+                        A small waterfront city tucked into St. Petersburg's southwest side.
+                    </p>
+                </a>
+            </li>
+            
+        </ul>
+    </div>
+</section>
+
+<!-- ============================================ -->
+<!--                   Reviews                    -->
+<!-- ============================================ -->
+
+<section id="reviews-1672">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">Testimonials</span>
+            <h2 class="cs-title">In Customers' Words</h2>
+        </div>
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile" src="/assets/svgs/google-review.svg" decoding="async" alt="google logo" width="50" height="50" aria-hidden="true" loading="lazy">
+                    </picture>
+                    <span class="cs-name">
+                        Travis
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+                <div class="wrapper">
+                    <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
+                    <p class="cs-review">
+                        *Recommended* Thanks to the team at Murray! I'm very pleased I gave them a call. Mr Murray provided us with an excellent, no-nonsense estimate and finished with professional execution. He even took pictures of the underneath so I knew it was done well. The work was clean and they left the site neat. A+
+                    </p>
+                </div>
+                <img class="cs-quote" aria-hidden="true" src="/assets/svgs/quote.svg" decoding="async" alt="quote icon" width="120" height="99">
+            </li>
+            <li class="cs-item">
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile" src="/assets/svgs/google-review.svg" decoding="async" alt="google logo" width="50" height="50" aria-hidden="true" loading="lazy">
+                    </picture>
+                    <span class="cs-name">
+                        William S
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+                <div class="wrapper">
+                    <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
+                    <p class="cs-review">
+                        thse guys are awesome, helped out when my trailer was torn up. they ripped up the old flooring, put new stuff down, and even threw in some drywall repair despite saying they don't typicallt offer it. emmit and chris really work within your budget and try to help you out as much as they can. fantastic company, i will be coming back.
+                    </p>
+                </div>
+                <img class="cs-quote" aria-hidden="true" src="/assets/svgs/quote.svg" decoding="async" alt="quote icon" width="120" height="99">
+            </li>
+            <li class="cs-item">
+                <div class="cs-flex-group">
+                    <picture class="cs-picture">
+                        <img class="cs-profile" src="/assets/svgs/google-review.svg" decoding="async" alt="google logo" width="50" height="50" aria-hidden="true" loading="lazy">
+                    </picture>
+                    <span class="cs-name">
+                        Ave G
+                        <span class="cs-job">Google Review</span>
+                    </span>
+                </div>
+                <div class="wrapper">
+                    <img class="cs-item-stars" aria-hidden="true" loading="lazy" decoding="async" src="/assets/svgs/stars.svg" alt="stars" width="96" height="16">
+                    <p class="cs-review">
+                        Emmit is an upstanding guy. When he came out to level my home, he let me know that several of my supports were leaning over. He replaced all of them including new wooden shims under the same price as the original levelling service. For a trailer owner on a budget, this is the best bang for your buck.
+                    </p>
+                </div>
+                <img class="cs-quote" aria-hidden="true" src="/assets/svgs/quote.svg" decoding="async" alt="quote icon" width="120" height="99">
+            </li>
+        </ul>
+    </div>
+</section>
+
+    {% include 'sections/cta.html' %}
+{% endblock %}
