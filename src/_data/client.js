@@ -17,7 +17,7 @@ module.exports = {
         tiktok: "https://www.tiktok.com/@murraymobileflorida",
     },
     //! Make sure you include the file protocol (e.g. https://) and that NO TRAILING SLASH is included
-    domain: "https://www.murraymobileservices.com",
+    domain: "https://murraymobileservices.com",
     // Passing the isProduction variable for use in HTML templates
     isProduction: process.env.ELEVENTY_ENV === "PROD",
 };
