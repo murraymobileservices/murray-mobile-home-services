@@ -7,7 +7,7 @@
         <!--Nav Logo-->
         <!--Logo is turned white in the css with a filter on dark mode-->
         <a href="/" class="cs-logo" aria-label="back to home">
-            <img src="/assets/svgs/logo.svg" alt="logo" width="210" height="29" aria-hidden="true" decoding="async">
+            <img src="/assets/images/logo.png" alt="logo" width="210" height="29" aria-hidden="true" decoding="async">
         </a>
         <!--Navigation List-->
         <nav class="cs-nav" role="navigation">
@@ -90,9 +90,6 @@
                             <img class="cs-drop-icon" src="/assets/svgs/dropdown.svg" alt="" width="15" height="15" decoding="async" aria-hidden="true">
                         </button>
                         <ul class="cs-drop-ul" aria-labelledby="services-dropdown-toggle">
-
-                            <!-- LIVE LOCATIONS -->
-
                             <li class="cs-drop-li">
                                 <a href="/hudson-fl/" class="cs-li-link cs-drop-link">Hudson</a>
                             </li>
@@ -195,6 +192,11 @@
                     <li class="cs-li">
                         <a href="/reviews/" class="cs-li-link {% if page.url == "/reviews/" %} cs-active {% endif %}" {% if page.url == "/reviews/" %} aria-current="page" {% endif %}>
                             Reviews
+                        </a>
+                    </li>
+                    <li class="cs-li">
+                        <a href="/faq/" class="cs-li-link {% if page.url == "/faq/" %} cs-active {% endif %}" {% if page.url == "/faq/" %} aria-current="page" {% endif %}>
+                            FAQ
                         </a>
                     </li>
                     <li class="cs-li cs-hide-on-desktop">
