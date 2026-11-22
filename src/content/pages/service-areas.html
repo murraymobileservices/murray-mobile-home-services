@@ -1,0 +1,68 @@
+---
+title: "Mobile Home Service Areas in Florida"
+description: "Murray Mobile Home Services works in 32 towns across Pasco, Hernando, Hillsborough, Pinellas and Citrus counties. Find your town and the repair pages that apply to your home."
+permalink: "/service-areas/"
+---
+
+{% extends "layouts/base.html" %}
+
+{% block head %}
+    <link rel="stylesheet" href="/assets/css/locations.css">
+{% endblock %}
+
+{% block body %}
+
+<!--  ============================================  -->
+<!--                   Locations                    -->
+<!--  ============================================  -->
+
+<section id="locations-1378" style="margin-top: 4rem;">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">Find your town</span>
+            <h1 class="cs-title">Mobile Home Service Areas in Florida</h1>
+            <p class="cs-text">Murray Mobile Home Services repairs and upgrades manufactured homes in 32 towns across Pasco, Hernando, Hillsborough, Pinellas and Citrus counties. Pick your town below to see the page for your area. If yours is not listed, call <a href="tel:{{ client.phoneForTel }}">{{ client.phoneFormatted }}</a> and we will tell you whether we can get to you.</p>
+        </div>
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <picture class="cs-picture">
+                    <img class="cs-icon" loading="lazy" decoding="async" src="/assets/svgs/location1.svg" alt="icon" width="48" height="48">
+                </picture>
+                <h3 class="cs-h3">Pasco County</h3>
+                <p class="cs-item-text"><a href="/hudson-fl/">Hudson</a>, <a href="/shady-hills-fl/">Shady Hills</a>, <a href="/new-port-richey-fl/">New Port Richey</a>, <a href="/port-richey-fl/">Port Richey</a>, <a href="/bayonet-point-fl/">Bayonet Point</a>, <a href="/holiday-fl/">Holiday</a>, <a href="/trinity-fl/">Trinity</a>, <a href="/jasmine-estates-fl/">Jasmine Estates</a>, <a href="/aripeka-fl/">Aripeka</a>, <a href="/odessa-fl/">Odessa</a>, <a href="/land-o-lakes-fl/">Land O Lakes</a>, <a href="/wesley-chapel-fl/">Wesley Chapel</a>, <a href="/zephyrhills-fl/">Zephyrhills</a> and <a href="/dade-city-fl/">Dade City</a>.</p>
+            </li>
+            <li class="cs-item">
+                <picture class="cs-picture">
+                    <img class="cs-icon" loading="lazy" decoding="async" src="/assets/svgs/location1.svg" alt="icon" width="48" height="48">
+                </picture>
+                <h3 class="cs-h3">Hernando County</h3>
+                <p class="cs-item-text"><a href="/spring-hill-fl/">Spring Hill</a>, <a href="/brooksville-fl/">Brooksville</a> and <a href="/weeki-wachee-fl/">Weeki Wachee</a>.</p>
+            </li>
+            <li class="cs-item">
+                <picture class="cs-picture">
+                    <img class="cs-icon" loading="lazy" decoding="async" src="/assets/svgs/location1.svg" alt="icon" width="48" height="48">
+                </picture>
+                <h3 class="cs-h3">Hillsborough County</h3>
+                <p class="cs-item-text"><a href="/tampa-fl/">Tampa</a>, <a href="/lutz-fl/">Lutz</a> and <a href="/plant-city-fl/">Plant City</a>.</p>
+            </li>
+            <li class="cs-item">
+                <picture class="cs-picture">
+                    <img class="cs-icon" loading="lazy" decoding="async" src="/assets/svgs/location1.svg" alt="icon" width="48" height="48">
+                </picture>
+                <h3 class="cs-h3">Pinellas County</h3>
+                <p class="cs-item-text"><a href="/clearwater-fl/">Clearwater</a>, <a href="/st-petersburg-fl/">St. Petersburg</a>, <a href="/tarpon-springs-fl/">Tarpon Springs</a>, <a href="/palm-harbor-fl/">Palm Harbor</a> and <a href="/safety-harbor-fl/">Safety Harbor</a>.</p>
+            </li>
+            <li class="cs-item">
+                <picture class="cs-picture">
+                    <img class="cs-icon" loading="lazy" decoding="async" src="/assets/svgs/location1.svg" alt="icon" width="48" height="48">
+                </picture>
+                <h3 class="cs-h3">Citrus County</h3>
+                <p class="cs-item-text"><a href="/crystal-river-fl/">Crystal River</a>, <a href="/inverness-fl/">Inverness</a>, <a href="/homosassa-fl/">Homosassa</a>, <a href="/lecanto-fl/">Lecanto</a>, <a href="/floral-city-fl/">Floral City</a>, <a href="/beverly-hills-fl/">Beverly Hills</a> and <a href="/hernando-fl/">Hernando</a>.</p>
+            </li>
+        </ul>
+    </div>
+</section>
+
+    {% include 'sections/cta.html' %}
+
+{% endblock %}
