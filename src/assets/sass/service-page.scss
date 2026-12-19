@@ -162,6 +162,39 @@
             display: block;
         }
 
+        /* photo + caption shown on phones, where the side image is hidden */
+        .cs-mobile-photo {
+            width: 100%;
+            margin: 0 0 calc(16 / 16 * 1rem) 0;
+
+            img {
+                border-radius: calc(16 / 16 * 1rem);
+            }
+
+            figcaption {
+                font-size: calc(14 / 16 * 1rem);
+                line-height: 1.5em;
+                margin-top: calc(8 / 16 * 1rem);
+                color: var(--bodyTextColor);
+            }
+        }
+
+        .cs-review {
+            width: 100%;
+            margin: 0 0 calc(24 / 16 * 1rem) 0;
+            padding-left: calc(16 / 16 * 1rem);
+            border-left: 4px solid var(--primary);
+
+            p {
+                margin: 0 0 calc(8 / 16 * 1rem) 0;
+            }
+
+            footer {
+                font-weight: 700;
+                color: var(--headerColor);
+            }
+        }
+
         .cs-image-group {
             width: calc(522 / 16 * 1em);
             height: calc(540 / 16 * 1em);
@@ -240,6 +273,10 @@
             /* sends it to the right in the 2nd position */
             order: 2;
         }
+
+        .cs-mobile-photo {
+            display: none;
+        }
     }
 }
 
@@ -281,7 +318,7 @@
                 color: var(--primaryLight);
             }
 
-            p, li {
+            p, li, figcaption, .cs-review footer {
                 color: #ebebeb;
             }
 
