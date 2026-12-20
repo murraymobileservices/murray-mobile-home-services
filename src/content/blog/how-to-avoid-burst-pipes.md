@@ -47,7 +47,7 @@ Call someone if you notice a water bill that's crept up, a soft spot in the floo
 
 ## Have a house up north?
 
-Colder states call for a more thorough routine. If you also look after a home in Maryland, this [winterization guide from a trusted handyman](https://www.nextdayjose.com/blog/how-to-winterize-home-prevent-frozen-pipes-maryland/) walks through the fall checklist and what to do on a hard freeze.
+Colder states call for a more thorough routine. If you also look after a home in Maryland, this <a href="https://www.nextdayjose.com/blog/how-to-winterize-home-prevent-frozen-pipes-maryland/" rel="nofollow">winterization guide from a trusted handyman</a> walks through the fall checklist and what to do on a hard freeze.
 
 ## We're here if you need us
 
