@@ -40,7 +40,7 @@ Under a mobile home, check the insulation and the vapor barrier. Wet insulation 
 
 Soft spots, cupping, lifting edges and musty smells all mean moisture has got into the floor. Don't sand, seal or cover it until it's dry all the way through.
 
-In a mobile home, a soft floor usually points to the subfloor, and that's where our [floor repair](https://murraymobileservices.com/mobile-home-floor-repair/) work starts. If you're reading this from Maryland with wet hardwood over a flooded basement, have a flooring specialist who handles [water damaged floor repair in Maryland](https://marylandhardwoodfloors.com/water-damaged-floor-repair-maryland/) check the moisture before you pull up boards. Some floors can be dried and saved.
+In a mobile home, a soft floor usually points to the subfloor, and that's where our [floor repair](https://murraymobileservices.com/mobile-home-floor-repair/) work starts. If you're reading this from Maryland with wet hardwood over a flooded basement, have a flooring specialist who handles <a href="https://marylandhardwoodfloors.com/water-damaged-floor-repair-maryland/" rel="nofollow">water damaged floor repair in Maryland</a> check the moisture before you pull up boards. Some floors can be dried and saved.
 
 ## What not to do
 
